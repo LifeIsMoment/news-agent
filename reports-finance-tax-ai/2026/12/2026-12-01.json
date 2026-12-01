@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:04:40Z",
+  "generated_at": "2026-12-01T11:53:29Z",
   "health": [
     {
       "count": 0,
@@ -17,21 +17,28 @@
       "source": "DIRECT-TAXIA-CLOA"
     },
     {
-      "count": 3,
+      "count": 2,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
       "source": "KR-AI-TAX-PRODUCT"
     },
     {
-      "count": 4,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
       "source": "KR-AUDIT-AI"
     },
     {
-      "count": 10,
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-TAX-AI-PRODUCT"
+    },
+    {
+      "count": 3,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -45,13 +52,6 @@
       "source": "GLOBAL-ACCOUNTING-AI-PRODUCT"
     },
     {
-      "count": 0,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "GLOBAL-TAX-AI-PRODUCT"
-    },
-    {
       "count": 1,
       "detail": "",
       "group": "뉴스·공식기관",
@@ -63,24 +63,24 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "GLOBAL-AP-AR-AI"
+      "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
     },
     {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
-    },
-    {
-      "count": 1,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
       "source": "GLOBAL-FINANCE-AGENT"
     },
     {
-      "count": 3,
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-AP-AR-AI"
+    },
+    {
+      "count": 1,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -94,7 +94,7 @@
       "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
     },
     {
-      "count": 11,
+      "count": 2,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -108,14 +108,7 @@
       "source": "FINANCE-AI-BENCHMARK-NEWS"
     },
     {
-      "count": 4,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "ACCOUNTING-VENDOR-WATCH"
-    },
-    {
-      "count": 5,
+      "count": 1,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -129,6 +122,13 @@
       "source": "KR-MOEF-TAX-DIGITAL"
     },
     {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "ACCOUNTING-VENDOR-WATCH"
+    },
+    {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
@@ -137,13 +137,6 @@
     },
     {
       "count": 0,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "KR-OPENDART-API"
-    },
-    {
-      "count": 1,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -161,7 +154,7 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-BOK-ECOS-API"
+      "source": "KR-OPENDART-API"
     },
     {
       "count": 0,
@@ -175,7 +168,7 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-PIPC-FINANCE-AI"
+      "source": "KR-BOK-ECOS-API"
     },
     {
       "count": 0,
@@ -183,6 +176,20 @@
       "group": "뉴스·공식기관",
       "ok": true,
       "source": "US-IRS-TREASURY-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-PIPC-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "US-SEC-PCAOB-FASB-AI"
     },
     {
       "count": 0,
@@ -217,13 +224,6 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "US-SEC-PCAOB-FASB-AI"
-    },
-    {
-      "count": 1,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
       "source": "JP-TAX-ACCOUNTING-AI"
     },
     {
@@ -236,13 +236,6 @@
     {
       "count": 0,
       "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "CN-TAX-FINANCE-AI"
-    },
-    {
-      "count": 1,
-      "detail": "",
       "group": "논문",
       "ok": true,
       "source": "ARXIV-ACCOUNTING-AGENTS"
@@ -250,9 +243,16 @@
     {
       "count": 0,
       "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "CN-TAX-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
       "group": "논문",
       "ok": true,
-      "source": "ARXIV-AUDIT-AI"
+      "source": "ARXIV-INVOICE-DOCUMENT-AI"
     },
     {
       "count": 0,
@@ -266,10 +266,24 @@
       "detail": "",
       "group": "논문",
       "ok": true,
-      "source": "ARXIV-INVOICE-DOCUMENT-AI"
+      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
     },
     {
-      "count": 1,
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "xaikorea/taxia"
+    },
+    {
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
@@ -280,38 +294,24 @@
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "xaikorea/taxia"
-    },
-    {
-      "count": 1,
-      "detail": "",
-      "group": "논문",
-      "ok": true,
-      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
-    },
-    {
-      "count": 2,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
       "source": "AI4Finance-Foundation/FinRobot"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "AI4Finance-Foundation/FinRL"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "AI4Finance-Foundation/FinRL-Trading"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
@@ -325,35 +325,35 @@
       "source": "patronus-ai/financebench"
     },
     {
-      "count": 5,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "OpenBB-finance/OpenBB"
-    },
-    {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "PolicyEngine/policyengine-core"
     },
     {
-      "count": 4,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "openfisca/openfisca-core"
     },
     {
-      "count": 85,
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/OpenBB"
+    },
+    {
+      "count": 11,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "frappe/erpnext"
     },
     {
-      "count": 5,
+      "count": 2,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
@@ -364,14 +364,14 @@
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "frappe/books"
+      "source": "PaddlePaddle/PaddleOCR"
     },
     {
       "count": 1,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "PaddlePaddle/PaddleOCR"
+      "source": "frappe/books"
     },
     {
       "count": 0,
@@ -379,6 +379,13 @@
       "group": "GitHub 신규 발견",
       "ok": true,
       "source": "GITHUB-TAX-AI-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-FINANCE-BENCHMARK-DISCOVERY"
     },
     {
       "count": 0,
@@ -392,6 +399,13 @@
       "detail": "",
       "group": "PyPI",
       "ok": true,
+      "source": "policyengine-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
       "source": "openbb"
     },
     {
@@ -399,24 +413,10 @@
       "detail": "",
       "group": "PyPI",
       "ok": true,
-      "source": "policyengine-core"
-    },
-    {
-      "count": 1,
-      "detail": "",
-      "group": "PyPI",
-      "ok": true,
       "source": "openfisca-core"
     },
     {
       "count": 0,
-      "detail": "",
-      "group": "GitHub 신규 발견",
-      "ok": true,
-      "source": "GITHUB-FINANCE-BENCHMARK-DISCOVERY"
-    },
-    {
-      "count": 1,
       "detail": "",
       "group": "PyPI",
       "ok": true,
@@ -444,7 +444,7 @@
       "source": "US-FEDERAL-REGISTER-FINANCE-AI"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 신규 발견",
       "ok": true,
@@ -455,14 +455,14 @@
       "detail": "",
       "group": "공식 페이지 변경",
       "ok": true,
-      "source": "국가법령정보 OPEN API 가이드"
+      "source": "OpenDART 개발가이드"
     },
     {
       "count": 0,
       "detail": "",
       "group": "공식 페이지 변경",
       "ok": true,
-      "source": "OpenDART 개발가이드"
+      "source": "국가법령정보 OPEN API 가이드"
     }
   ],
   "items": [
@@ -2159,6 +2159,28 @@
       "track": "오픈소스 프로젝트",
       "uid": "f9b30574670bc037310c7a5b",
       "url": "https://github.com/docling-project/docling/commit/cc8aa2be71a40ed659cf5321e3e9e1e517bb2856"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-01T10:18:29Z",
+      "query_names": [
+        "GLOBAL-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "Multibagg AI",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Aditya Birla Capital Limited discloses 7,500+ AI audit checks Multibagg AI",
+      "title": "Aditya Birla Capital Limited discloses 7,500+ AI audit checks",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "0d78d86630e25b111f8d247a",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEIzWHFOTV9IZ24yekVrcjZhcF9lbmVETnd4d1VNbmtSYUNjZUxzU0RNZGNGckM1MERIYUNpVW9zOXJMTmNLeTVCSFB6TXJuZkp2ZjcwbW14eXoxSHg0VnZ5dllveVJzX2J1Tm5xY243VkRXSXBwMWtIU3R6MFVNSExoZ2dFM1gzc3I0eXFmbG04azlVVVZTMTJqbEpwWkdra3lMODdVcEd1dw?oc=5"
     },
     {
       "category": "감사·내부통제·부정탐지",
