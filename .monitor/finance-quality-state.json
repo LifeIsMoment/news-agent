@@ -1,31 +1,6 @@
 {
   "history": [
     {
-      "actionable_core_items": 0,
-      "baseline_top_share": 0.0,
-      "category_coverage": 3,
-      "changed": false,
-      "date": "2026-11-03",
-      "health_rate": 0.9892,
-      "items": 86,
-      "noise_top_share": 0.0,
-      "official_items": 1,
-      "official_or_paper_share": 0.0,
-      "open_source_items": 469,
-      "paper_items": 1,
-      "pipeline_average_minutes": 0.54,
-      "pipeline_success_rate": 1.0,
-      "pipeline_timed_out": 0,
-      "primary_evidence_share": 1.0,
-      "quality_score": 71,
-      "reports": 7,
-      "secondary_items": 67,
-      "taxia_top_share": 0.0,
-      "top_core_purity": 1.0,
-      "top_count": 20,
-      "vendor_items": 18
-    },
-    {
       "actionable_core_items": 8,
       "baseline_top_share": 0.0,
       "category_coverage": 4,
@@ -749,8 +724,33 @@
       "top_core_purity": 1.0,
       "top_count": 20,
       "vendor_items": 13
+    },
+    {
+      "actionable_core_items": 6,
+      "baseline_top_share": 0.0,
+      "category_coverage": 4,
+      "changed": false,
+      "date": "2026-12-03",
+      "health_rate": 0.987,
+      "items": 98,
+      "noise_top_share": 0.0,
+      "official_items": 4,
+      "official_or_paper_share": 0.0,
+      "open_source_items": 521,
+      "paper_items": 2,
+      "pipeline_average_minutes": 0.49,
+      "pipeline_success_rate": 0.9,
+      "pipeline_timed_out": 0,
+      "primary_evidence_share": 1.0,
+      "quality_score": 79,
+      "reports": 7,
+      "secondary_items": 90,
+      "taxia_top_share": 0.0,
+      "top_core_purity": 1.0,
+      "top_count": 20,
+      "vendor_items": 15
     }
   ],
-  "last_quality_score": 76,
-  "last_run_at": "2026-12-02T18:14:55.348413Z"
+  "last_quality_score": 79,
+  "last_run_at": "2026-12-03T22:07:41.770502Z"
 }
