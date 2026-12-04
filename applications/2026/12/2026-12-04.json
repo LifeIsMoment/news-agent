@@ -13,7 +13,7 @@
         "회귀 임계값과 실패 원인이 기록된다.",
         "중요 세법 변경 질문이 배포 전 자동 실행된다."
       ],
-      "action_id": "A-3ab74b89ad",
+      "action_id": "A-875cfe6aea",
       "actionability": 68,
       "automatic_scope": "모니터링 필터·점수·보고서 구성은 안전 범위에서 자동 조정 가능. xaikorea/taxia 소스 변경은 대상 저장소 쓰기 권한과 프로젝트 테스트 통과 후에만 가능.",
       "category": "세무 AI·조세기술",
@@ -46,10 +46,10 @@
       "jurisdiction": "제품 생태계",
       "limitations": "자동 분류 결과다. 실제 적용범위·시행일·예외·원문 문언과 현재 코드는 담당자가 확인해야 한다.",
       "proposed_change": "격리된 PoC에서 결정론적 세액 계산·기간 버전 모델·정책 테스트 패턴을 비교 검증한다. 현재 TAXiA 구현과 정확도·인용·지연·비용·라이선스를 비교한 뒤, 명확한 우위가 입증된 최소 단위만 채택한다.",
-      "published_at": "2026-12-03T19:19:13Z",
+      "published_at": "2026-12-04T03:21:44Z",
       "rationale": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
       "source": "PyPI JSON API",
-      "source_uid": "3ab74b89ad1df7cee2a20a98",
+      "source_uid": "875cfe6aeac07df74cc5ab00",
       "target_files": [
         "src/taxia/",
         "src/js/",
@@ -65,7 +65,7 @@
         "src/taxia/retrieval/data_loader_user.py"
       ],
       "target_repository": "xaikorea/taxia",
-      "title": "PyPI policyengine-core 3.42.0 릴리스",
+      "title": "PyPI policyengine-core 3.42.1 릴리스",
       "url": "https://pypi.org/project/policyengine-core/"
     },
     {
@@ -133,7 +133,7 @@
     }
   ],
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T22:04:11Z",
+  "generated_at": "2026-12-04T11:30:30Z",
   "schema_version": 1,
   "source_reports": [
     "reports/2026/12/2026-12-04.json",
