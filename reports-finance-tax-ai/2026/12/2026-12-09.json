@@ -1,0 +1,2364 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:57:30Z",
+  "health": [
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-AI-ACCOUNTING-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "DIRECT-TAXIA-CLOA"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-AI-TAX-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-ACCOUNTING-AI-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-FINANCE-CFO-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-TAX-AI-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-FINANCE-AGENT"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-FINANCE-MCP"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-AP-AR-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "TAX-VENDOR-WATCH"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "ACCOUNTING-VENDOR-WATCH"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "PROFESSIONAL-FIRMS-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-NTS-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "FINANCE-AI-BENCHMARK-NEWS"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-MOEF-TAX-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-FSC-FSS-AI-FINANCE"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-OPENDART-API"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-KASB-STANDARDS"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-LAW-OPEN-API"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-BOK-ECOS-API"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "KR-PIPC-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "US-IRS-TREASURY-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "IFRS-EFRAG-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "US-SEC-PCAOB-FASB-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "UK-HMRC-FRC-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "OECD-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-TAX-REASONING-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-ACCOUNTING-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "JP-TAX-ACCOUNTING-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-QA-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "EU-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "xaikorea/taxia"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-INVOICE-DOCUMENT-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "CN-TAX-FINANCE-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/agents-for-openbb"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PolicyEngine/policyengine-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "openfisca/openfisca-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/OpenBB"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "patronus-ai/financebench"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/books"
+    },
+    {
+      "count": 31,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "docling-project/docling"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PaddlePaddle/PaddleOCR"
+    },
+    {
+      "count": 79,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/erpnext"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-TAX-AI-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "taxia-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openbb"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "policyengine-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openfisca-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "docling"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "paddleocr"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-ACCOUNTING-AI-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-INVOICE-AGENT-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 규정 API",
+      "ok": true,
+      "source": "US-FEDERAL-REGISTER-FINANCE-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-FINANCE-BENCHMARK-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "국가법령정보 OPEN API 가이드"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "OpenDART 개발가이드"
+    }
+  ],
+  "items": [
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-09T06:11:03Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-09T06:58:31Z; stars 42006; forks 13762; open issues 1665; archived False.",
+      "title": "frappe/erpnext 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "0bcfc6c173c2407ecc648970",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T20:10:46Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: fix flaky test_combined_plan_skips_references_of_items_without_default_bom",
+      "title": "frappe/erpnext 커밋 044409e386: test: fix flaky test_combined_plan_skips_references_of_items_without_default_bom",
+      "track": "오픈소스 프로젝트",
+      "uid": "a122c6a86783eff43e92692b",
+      "url": "https://github.com/frappe/erpnext/commit/044409e38664eeed98324dc44215ea36caee058b"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-08T19:04:41Z",
+      "query_names": [
+        "frappe/books"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-10-02T10:56:40Z; stars 5018; forks 1182; open issues 142; archived True.",
+      "title": "frappe/books 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "b1da54e1b0055e2145982add",
+      "url": "https://github.com/frappe/books"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T18:08:07Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(assets): open Maintenance Log links for asset names with quotes",
+      "title": "frappe/erpnext 커밋 a53d99a501: fix(assets): open Maintenance Log links for asset names with quotes",
+      "track": "오픈소스 프로젝트",
+      "uid": "cbd472d671e7f2ef0f014675",
+      "url": "https://github.com/frappe/erpnext/commit/a53d99a501e5bbd0e8dd92062a4ceea161b6ba74"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:45:46Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf: skip paging when no stock ledger entry exists before the posting date",
+      "title": "frappe/erpnext 커밋 269da6f320: perf: skip paging when no stock ledger entry exists before the posting date",
+      "track": "오픈소스 프로젝트",
+      "uid": "ae53b24d390c5b445518012e",
+      "url": "https://github.com/frappe/erpnext/commit/269da6f32066f1c6511a2035dcb4ded31dbb1985"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:34:17Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: no delivery note from a rate adjustment entry",
+      "title": "frappe/erpnext 커밋 605595d4d6: test: no delivery note from a rate adjustment entry",
+      "track": "오픈소스 프로젝트",
+      "uid": "22b88dccf433eec57f38ef99",
+      "url": "https://github.com/frappe/erpnext/commit/605595d4d66071086cd17f03dea0c41a28f9252d"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:34:07Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): don't make delivery notes from rate adjustment entries",
+      "title": "frappe/erpnext 커밋 5d5514bdd3: fix(selling): don't make delivery notes from rate adjustment entries",
+      "track": "오픈소스 프로젝트",
+      "uid": "a91bf8798c3f792b4d882531",
+      "url": "https://github.com/frappe/erpnext/commit/5d5514bdd347ece5f4633b6a90040af81c191f47"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:32:42Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: drop the old serial no index under its postgres name too",
+      "title": "frappe/erpnext 커밋 764c4af3b0: fix: drop the old serial no index under its postgres name too",
+      "track": "오픈소스 프로젝트",
+      "uid": "22b0af3926d03621199548e5",
+      "url": "https://github.com/frappe/erpnext/commit/764c4af3b058cf95506d188a889b00b60d8dd903"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:32:18Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: rate adjustment entry keeps the invoice's disabled sales person",
+      "title": "frappe/erpnext 커밋 793fafc993: test: rate adjustment entry keeps the invoice's disabled sales person",
+      "track": "오픈소스 프로젝트",
+      "uid": "01e4c5fd850ac24f16c8b8ed",
+      "url": "https://github.com/frappe/erpnext/commit/793fafc993444d8a7e8119a8fe345ac92085fead"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:31:56Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): keep the invoice's sales team valid on its rate adjustment entries",
+      "title": "frappe/erpnext 커밋 a34bae7db7: fix(selling): keep the invoice's sales team valid on its rate adjustment entries",
+      "track": "오픈소스 프로젝트",
+      "uid": "f177dbcc32ffd59ea7a3fea3",
+      "url": "https://github.com/frappe/erpnext/commit/a34bae7db742b9460d0af41efcd6d2dc3cb8d42f"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:24:36Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "refactor: check the batch filter once for both serial no paths",
+      "title": "frappe/erpnext 커밋 fd130d2e55: refactor: check the batch filter once for both serial no paths",
+      "track": "오픈소스 프로젝트",
+      "uid": "8d3c0f0303860f79af89cbed",
+      "url": "https://github.com/frappe/erpnext/commit/fd130d2e556331fa38aec4d6c181cc2cc76789d2"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T17:19:10Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: add the new serial no index on existing sites before dropping the old one",
+      "title": "frappe/erpnext 커밋 3ae0f9e4a6: fix: add the new serial no index on existing sites before dropping the old one",
+      "track": "오픈소스 프로젝트",
+      "uid": "4eb42fc03e5c596d1a2268f8",
+      "url": "https://github.com/frappe/erpnext/commit/3ae0f9e4a6e31d9555ea50be837a0a24eb693f4b"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T14:56:54Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(stock): drop stock balance valuation rate test",
+      "title": "frappe/erpnext 커밋 72fa7a5fe6: test(stock): drop stock balance valuation rate test",
+      "track": "오픈소스 프로젝트",
+      "uid": "865678d0f0729bc5462b5a48",
+      "url": "https://github.com/frappe/erpnext/commit/72fa7a5fe6b431cfd4962d1f27654e238f14616a"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T14:56:00Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "refactor(stock): skip valuation rate with the other unrounded keys",
+      "title": "frappe/erpnext 커밋 8a2f71a45d: refactor(stock): skip valuation rate with the other unrounded keys",
+      "track": "오픈소스 프로젝트",
+      "uid": "ab42b2e49c38ea28258b985f",
+      "url": "https://github.com/frappe/erpnext/commit/8a2f71a45d0ab1651ec84b4df427f814847a4897"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T14:46:08Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: pass the user's email as comment email on hold",
+      "title": "frappe/erpnext 커밋 ad7a12c018: fix: pass the user's email as comment email on hold",
+      "track": "오픈소스 프로젝트",
+      "uid": "b8bce709b6de024a14067699",
+      "url": "https://github.com/frappe/erpnext/commit/ad7a12c018fa943ce4ad29764bed3f6adbe5e3f1"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T14:45:32Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: keep emails as user IDs in tests",
+      "title": "frappe/erpnext 커밋 3456c0ccc6: fix: keep emails as user IDs in tests",
+      "track": "오픈소스 프로젝트",
+      "uid": "957376d71c5d154bdd7a34f8",
+      "url": "https://github.com/frappe/erpnext/commit/3456c0ccc6a40b1ad641aa73fe1c91f3cfa0b6df"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T13:32:04Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf: drop the old item and warehouse index from serial no",
+      "title": "frappe/erpnext 커밋 e54c5b6610: perf: drop the old item and warehouse index from serial no",
+      "track": "오픈소스 프로젝트",
+      "uid": "21957cb73e8274542ff4f8cb",
+      "url": "https://github.com/frappe/erpnext/commit/e54c5b6610fa234a034068ef2ab4480c70065b3c"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T13:28:57Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: backdated auto-pick skips serial nos out of stock then",
+      "title": "frappe/erpnext 커밋 6fb5a85fd3: test: backdated auto-pick skips serial nos out of stock then",
+      "track": "오픈소스 프로젝트",
+      "uid": "ce6f5a9fca00faf6214628c0",
+      "url": "https://github.com/frappe/erpnext/commit/6fb5a85fd38d13373a3b8e2163409d67193b9bfb"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T13:28:56Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf: index serial nos by item, warehouse and creation",
+      "title": "frappe/erpnext 커밋 8f3da1b608: perf: index serial nos by item, warehouse and creation",
+      "track": "오픈소스 프로젝트",
+      "uid": "6702d61eea8b2fa399aed734",
+      "url": "https://github.com/frappe/erpnext/commit/8f3da1b608339009a31a9e87925f80a0ed8d8b3b"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T13:28:55Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf: pick backdated serial nos page by page",
+      "title": "frappe/erpnext 커밋 83c89cf007: perf: pick backdated serial nos page by page",
+      "track": "오픈소스 프로젝트",
+      "uid": "2f3aa1243a81d6af85ceb774",
+      "url": "https://github.com/frappe/erpnext/commit/83c89cf007893f5994c5611ed4c1c81d602abe05"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:48:20Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: use QUERY for item tax map, its taxes list can outgrow a GET",
+      "title": "frappe/erpnext 커밋 8d3fb25bfe: fix: use QUERY for item tax map, its taxes list can outgrow a GET",
+      "track": "오픈소스 프로젝트",
+      "uid": "994bd4b23b924ed342bb562f",
+      "url": "https://github.com/frappe/erpnext/commit/8d3fb25bfebee5b74177af94349f1ba6cd0498bb"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:32:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(stock): cover valuation rate below float precision in stock balance",
+      "title": "frappe/erpnext 커밋 096fbb8cbb: test(stock): cover valuation rate below float precision in stock balance",
+      "track": "오픈소스 프로젝트",
+      "uid": "7d656758e51beb7c9eea1b66",
+      "url": "https://github.com/frappe/erpnext/commit/096fbb8cbb72c0aa3c5f267f1bee9e6f699e3bbb"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:32:50Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): do not round stock balance valuation rate to float precision",
+      "title": "frappe/erpnext 커밋 8c8242b91d: fix(stock): do not round stock balance valuation rate to float precision",
+      "track": "오픈소스 프로젝트",
+      "uid": "49c86f37064583c5dedf477c",
+      "url": "https://github.com/frappe/erpnext/commit/8c8242b91d726220fe3ba14af79d30df44f8d6e7"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:20:08Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: use QUERY for read calls that send a list, so long lists fit",
+      "title": "frappe/erpnext 커밋 0ed24e14a8: fix: use QUERY for read calls that send a list, so long lists fit",
+      "track": "오픈소스 프로젝트",
+      "uid": "4ac788bc870f373320915548",
+      "url": "https://github.com/frappe/erpnext/commit/0ed24e14a8671df54ca5a50d4e39d9d59177591a"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:20:08Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: keep POST for material request item details, it can insert an Item Price",
+      "title": "frappe/erpnext 커밋 4c53cf750b: fix: keep POST for material request item details, it can insert an Item Price",
+      "track": "오픈소스 프로젝트",
+      "uid": "1769eef64d2d11b430281a8b",
+      "url": "https://github.com/frappe/erpnext/commit/4c53cf750bfb1a27d7d3906bf7ce99fbf5d47777"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:20:08Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: pass GET as the request type, not the args, of get_purpose_options",
+      "title": "frappe/erpnext 커밋 9ebbe343d6: fix: pass GET as the request type, not the args, of get_purpose_options",
+      "track": "오픈소스 프로젝트",
+      "uid": "384342e4701e850e9536923e",
+      "url": "https://github.com/frappe/erpnext/commit/9ebbe343d64b24a5b2642e2a74a4d183341579b5"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T12:15:35Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "refactor(stock): simplify bundle component qty map in packing items report",
+      "title": "frappe/erpnext 커밋 399a805400: refactor(stock): simplify bundle component qty map in packing items report",
+      "track": "오픈소스 프로젝트",
+      "uid": "01fce6669417fd00fd274f21",
+      "url": "https://github.com/frappe/erpnext/commit/399a805400b7c48be65d6853ad3ddcba2d467cd1"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:26:49Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "feat: turn on Skip Semi-Finished Goods with Process Manufacturing in BOM Creator",
+      "title": "frappe/erpnext 커밋 382eeb7be9: feat: turn on Skip Semi-Finished Goods with Process Manufacturing in BOM Creator",
+      "track": "오픈소스 프로젝트",
+      "uid": "25095d3270dbafb8fd81b1bf",
+      "url": "https://github.com/frappe/erpnext/commit/382eeb7be9084111bf8028bc98992984e94da088"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:11:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): unlink rate adjustment entries from subcontracting inward orders",
+      "title": "frappe/erpnext 커밋 6780a9ab29: fix(selling): unlink rate adjustment entries from subcontracting inward orders",
+      "track": "오픈소스 프로젝트",
+      "uid": "2ca413f5ab10ec1beb0aa9b3",
+      "url": "https://github.com/frappe/erpnext/commit/6780a9ab291785fe94b52c3e087cea98cf230df4"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:09:30Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: rate adjustment entry keeps the customer PO number",
+      "title": "frappe/erpnext 커밋 4a0e710e6a: test: rate adjustment entry keeps the customer PO number",
+      "track": "오픈소스 프로젝트",
+      "uid": "36aa1ce855d6ab17f72ae54d",
+      "url": "https://github.com/frappe/erpnext/commit/4a0e710e6a9e4f44d4b9653ed143c46eaf9aeaa8"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:09:19Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): don't redeem coupons on rate adjustment entries",
+      "title": "frappe/erpnext 커밋 0b7443b6d3: fix(selling): don't redeem coupons on rate adjustment entries",
+      "track": "오픈소스 프로젝트",
+      "uid": "cb74d7269bc48dc24e211034",
+      "url": "https://github.com/frappe/erpnext/commit/0b7443b6d30a766807581a24fd8ce72398aaf364"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:09:19Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): allow repeated items on rate adjustment entries",
+      "title": "frappe/erpnext 커밋 cf093eff04: fix(selling): allow repeated items on rate adjustment entries",
+      "track": "오픈소스 프로젝트",
+      "uid": "a1cafc396b03815f736ff1ce",
+      "url": "https://github.com/frappe/erpnext/commit/cf093eff04451deea36c1156020496f570debce1"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:09:19Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): keep customer PO number on rate adjustment entries",
+      "title": "frappe/erpnext 커밋 e69b92c1f6: fix(selling): keep customer PO number on rate adjustment entries",
+      "track": "오픈소스 프로젝트",
+      "uid": "cf05752ccd0c6d1d6628e369",
+      "url": "https://github.com/frappe/erpnext/commit/e69b92c1f6ba73b405c6fc78ca8d337809a1e8d0"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T11:09:12Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: rate adjustment entry does not bill the order or delivery note",
+      "title": "frappe/erpnext 커밋 2fe9b99e3e: test: rate adjustment entry does not bill the order or delivery note",
+      "track": "오픈소스 프로젝트",
+      "uid": "972663553142a42f547dfd2f",
+      "url": "https://github.com/frappe/erpnext/commit/2fe9b99e3ef581b14611d49871f69f0c82673fc3"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T10:57:48Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge branch 'develop' into fix/employee-preferred-user-email",
+      "title": "frappe/erpnext 커밋 0bf257d515: Merge branch 'develop' into fix/employee-preferred-user-email",
+      "track": "오픈소스 프로젝트",
+      "uid": "7e2d69f092d717be2f8325f0",
+      "url": "https://github.com/frappe/erpnext/commit/0bf257d51539570c55fd0bc7f9fd2192f4e93c02"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T10:56:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): unlink rate adjustment entries from sales orders and delivery notes",
+      "title": "frappe/erpnext 커밋 580e967970: fix(selling): unlink rate adjustment entries from sales orders and delivery notes",
+      "track": "오픈소스 프로젝트",
+      "uid": "56510960064605393db41e41",
+      "url": "https://github.com/frappe/erpnext/commit/580e9679705492adbf74cf2f1c6b4e07afeece56"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T10:53:50Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(portal): show item description as plain text on the order page",
+      "title": "frappe/erpnext 커밋 06b001ad96: fix(portal): show item description as plain text on the order page",
+      "track": "오픈소스 프로젝트",
+      "uid": "77bdd34b812735beddd43504",
+      "url": "https://github.com/frappe/erpnext/commit/06b001ad96443745c5693ed287bbe2851daca55b"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:55:16Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): mount the plant builder island by its new name in bom creator",
+      "title": "frappe/erpnext 커밋 16a82d2a53: fix(manufacturing): mount the plant builder island by its new name in bom creator",
+      "track": "오픈소스 프로젝트",
+      "uid": "609a4e62937fb6ea57667f5b",
+      "url": "https://github.com/frappe/erpnext/commit/16a82d2a53394719613871d09ac0059119bc18ff"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:55:15Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf(manufacturing): build the plant builder page in erpnext's island build",
+      "title": "frappe/erpnext 커밋 aa520c8188: perf(manufacturing): build the plant builder page in erpnext's island build",
+      "track": "오픈소스 프로젝트",
+      "uid": "9a2c2590f25d2250d0482c3f",
+      "url": "https://github.com/frappe/erpnext/commit/aa520c81884b783ada58f2e469b913cd629fe82b"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:24:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): convert bundle component uom in bundle stock reports",
+      "title": "frappe/erpnext 커밋 40d325c0c7: fix(stock): convert bundle component uom in bundle stock reports",
+      "track": "오픈소스 프로젝트",
+      "uid": "5341d7bee6e903fc86983977",
+      "url": "https://github.com/frappe/erpnext/commit/40d325c0c7c1275a45ed7b94c2bbaf963c9717be"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:24:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(stock): add bundle component uom cases to bundle stock reports",
+      "title": "frappe/erpnext 커밋 e8feb6e6f8: test(stock): add bundle component uom cases to bundle stock reports",
+      "track": "오픈소스 프로젝트",
+      "uid": "6ed033ed1ea42d00562ab094",
+      "url": "https://github.com/frappe/erpnext/commit/e8feb6e6f8993a319fb1d259104d42cbb65b4bc5"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:21:38Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pos): lock and re-read status before retrying a queued closing entry",
+      "title": "frappe/erpnext 커밋 cd4a5a246d: fix(pos): lock and re-read status before retrying a queued closing entry",
+      "track": "오픈소스 프로젝트",
+      "uid": "74a4ec4eedc2d6b87b6c79a5",
+      "url": "https://github.com/frappe/erpnext/commit/cd4a5a246d06a4c49e249b7573434d0d365734f1"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:21:38Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pos): allow retry and cancel of pos closing entry stuck in queued",
+      "title": "frappe/erpnext 커밋 f94797af57: fix(pos): allow retry and cancel of pos closing entry stuck in queued",
+      "track": "오픈소스 프로젝트",
+      "uid": "a8ec5a6a857118c93bfc10e6",
+      "url": "https://github.com/frappe/erpnext/commit/f94797af5728f75822195ee23f38557504d63d6c"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T09:08:41Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "refactor: use GET / QUERY for endpoints that only read data",
+      "title": "frappe/erpnext 커밋 2c855d5d01: refactor: use GET / QUERY for endpoints that only read data",
+      "track": "오픈소스 프로젝트",
+      "uid": "1fccdfd2b8f1984a61c53712",
+      "url": "https://github.com/frappe/erpnext/commit/2c855d5d0160e6db4baf9b08306b1cf75d8a8267"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T08:53:27Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: carry allow zero valuation rate over to returns",
+      "title": "frappe/erpnext 커밋 2ab1a7ec1a: fix: carry allow zero valuation rate over to returns",
+      "track": "오픈소스 프로젝트",
+      "uid": "e9222552366415c393f3def2",
+      "url": "https://github.com/frappe/erpnext/commit/2ab1a7ec1a9e7478a3b84562bc0f2508fc977530"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T08:53:27Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: return keeps allow zero valuation rate of the original row",
+      "title": "frappe/erpnext 커밋 a599aa5995: test: return keeps allow zero valuation rate of the original row",
+      "track": "오픈소스 프로젝트",
+      "uid": "d5d88c1970dd1ff62b47eec3",
+      "url": "https://github.com/frappe/erpnext/commit/a599aa5995acfdb77fa0917d668b0b2b2254ac23"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T08:46:17Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: stand-alone sales return keeps zero incoming rate with existing stock",
+      "title": "frappe/erpnext 커밋 fadfc91ae4: test: stand-alone sales return keeps zero incoming rate with existing stock",
+      "track": "오픈소스 프로젝트",
+      "uid": "050be18c18b254e3c5b6de98",
+      "url": "https://github.com/frappe/erpnext/commit/fadfc91ae409feeb3c9ab3cd93c4753aa9bb8435"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T08:46:16Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): keep zero incoming rate on stand-alone sales returns that allow zero valuation",
+      "title": "frappe/erpnext 커밋 eba64e05d5: fix(stock): keep zero incoming rate on stand-alone sales returns that allow zero valuation",
+      "track": "오픈소스 프로젝트",
+      "uid": "a8e84b7adc16a6f13514121a",
+      "url": "https://github.com/frappe/erpnext/commit/eba64e05d509592be9806b904f052fc8fbc583a6"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T04:23:24Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: use framework APIs instead of deprecated frappe.client methods",
+      "title": "frappe/erpnext 커밋 b51fe68134: test: use framework APIs instead of deprecated frappe.client methods",
+      "track": "오픈소스 프로젝트",
+      "uid": "4d3e2bc35f507cd19f954516",
+      "url": "https://github.com/frappe/erpnext/commit/b51fe681345228fb227fc321a048ae4d96e966f6"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T03:30:03Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(manufacturing): allow a repeated item on the sales order of the references test",
+      "title": "frappe/erpnext 커밋 643e7fa5d1: test(manufacturing): allow a repeated item on the sales order of the references test",
+      "track": "오픈소스 프로젝트",
+      "uid": "37cc15180b552a5dca6de24a",
+      "url": "https://github.com/frappe/erpnext/commit/643e7fa5d1a27e072dd5fa8050c683d917565f1a"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:56:28Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): round work order qty on a sales order line to its field precision",
+      "title": "frappe/erpnext 커밋 5cf3e08a37: fix(manufacturing): round work order qty on a sales order line to its field precision",
+      "track": "오픈소스 프로젝트",
+      "uid": "aff0f67bd226bf40b420058b",
+      "url": "https://github.com/frappe/erpnext/commit/5cf3e08a37fa3a39f18112305d839ab35d5ff4d4"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:36:18Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): pick the sales order qty path from the work order's plan row",
+      "title": "frappe/erpnext 커밋 5dab1dfef0: fix(manufacturing): pick the sales order qty path from the work order's plan row",
+      "track": "오픈소스 프로젝트",
+      "uid": "36e37c86766f7afd83563eee",
+      "url": "https://github.com/frappe/erpnext/commit/5dab1dfef0e981f0c5094b78b9529c17d5e21713"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:36:18Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): keep the sales order on a row that combines components of one bundle line",
+      "title": "frappe/erpnext 커밋 b53c414cfc: fix(manufacturing): keep the sales order on a row that combines components of one bundle line",
+      "track": "오픈소스 프로젝트",
+      "uid": "e12d0605643d02c7b8ef067c",
+      "url": "https://github.com/frappe/erpnext/commit/b53c414cfcb0e3bb6a390bbd992777b9a22f0aca"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:22:42Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(manufacturing): work order of a kept row updates its sales order line",
+      "title": "frappe/erpnext 커밋 df5de6b5f7: test(manufacturing): work order of a kept row updates its sales order line",
+      "track": "오픈소스 프로젝트",
+      "uid": "58992e5476beaf5564604d74",
+      "url": "https://github.com/frappe/erpnext/commit/df5de6b5f7f5a69cd8596e3382fec7ac62eb69a7"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:22:26Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(manufacturing): check references of a combined row when another item has no default BOM",
+      "title": "frappe/erpnext 커밋 f04e8f106b: test(manufacturing): check references of a combined row when another item has no default BOM",
+      "track": "오픈소스 프로젝트",
+      "uid": "e8ede1d4fd5a65f4d52bfe52",
+      "url": "https://github.com/frappe/erpnext/commit/f04e8f106be68b5f59a52cabe6f3fcdaebe3fe4a"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-08T02:22:03Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): add references only for combined rows of a consolidated production plan",
+      "title": "frappe/erpnext 커밋 b0c39934d9: fix(manufacturing): add references only for combined rows of a consolidated production plan",
+      "track": "오픈소스 프로젝트",
+      "uid": "1ede732740d8ec91edf3dd01",
+      "url": "https://github.com/frappe/erpnext/commit/b0c39934d91a72e68332b127874a0411d6629da1"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T06:48:32Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-08T17:02:01Z; stars 71684; forks 5570; open issues 1223; archived False.",
+      "title": "docling-project/docling 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "bdb660e2a5b26c9eed7a6589",
+      "url": "https://github.com/docling-project/docling"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T06:34:10Z",
+      "query_names": [
+        "PaddlePaddle/PaddleOCR"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-03T07:14:18Z; stars 94060; forks 11784; open issues 309; archived False.",
+      "title": "PaddlePaddle/PaddleOCR 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "8d58e499ae89a30e1c1743af",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T06:03:04Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinGPT"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-07T01:21:00Z; stars 21783; forks 3081; open issues 48; archived False.",
+      "title": "AI4Finance-Foundation/FinGPT 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "74f1a992fedd2009f7a7c3be",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T05:49:05Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-08T00:33:51Z; stars 17277; forks 3680; open issues 326; archived False.",
+      "title": "AI4Finance-Foundation/FinRL 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "d3cb3942d583ad36a6d1f9db",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    {
+      "category": "재무분석·FP&A·CFO",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "재무 분석, 예산·현금흐름·예측, 경영 의사결정 품질과 검증 구조에 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T04:48:22Z",
+      "query_names": [
+        "OpenBB-finance/OpenBB"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-11-29T20:31:11Z; stars 76180; forks 7979; open issues 123; archived False.",
+      "title": "OpenBB-finance/OpenBB 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "4fc9f8ee6c7582eb3a025b9d",
+      "url": "https://github.com/openbq-org/OpenBB"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T04:14:54Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRobot"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-08T11:20:26Z; stars 8551; forks 1443; open issues 84; archived False.",
+      "title": "AI4Finance-Foundation/FinRobot 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "4a5d94e3ce341b0b888a0ad5",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-09T01:57:45Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL-Trading"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-09-18T01:13:20Z; stars 4015; forks 1152; open issues 55; archived False.",
+      "title": "AI4Finance-Foundation/FinRL-Trading 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "80ba5f826a32851cac435701",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T17:02:01Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(docx): preserve nested list hierarchy across empty spacer paragraphs (#4951)",
+      "title": "docling-project/docling 커밋 6967150595: fix(docx): preserve nested list hierarchy across empty spacer paragraphs (#4951)",
+      "track": "오픈소스 프로젝트",
+      "uid": "09f917a1a6a3cba8b8dd6e24",
+      "url": "https://github.com/docling-project/docling/commit/6967150595bb60d67bbca17c5bce398049c23f1f"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T17:01:21Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(html): keep the table rows after a row without cells (#5587)",
+      "title": "docling-project/docling 커밋 826e1b8bdb: fix(html): keep the table rows after a row without cells (#5587)",
+      "track": "오픈소스 프로젝트",
+      "uid": "fb9fbbbd638733349901e6ff",
+      "url": "https://github.com/docling-project/docling/commit/826e1b8bdbb26b2f831939109fb67772f4e982f4"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:50:33Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(jats): keep the content after a reference list or subsection out of it (#5642)",
+      "title": "docling-project/docling 커밋 84b2d2ecf8: fix(jats): keep the content after a reference list or subsection out of it (#5642)",
+      "track": "오픈소스 프로젝트",
+      "uid": "58f177e781e838bbe1d841db",
+      "url": "https://github.com/docling-project/docling/commit/84b2d2ecf832e45a16287fbaf7b6f1772b435fb6"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:34:41Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(datamodel): keep the extension of a stream name that starts with a dot (#5698)",
+      "title": "docling-project/docling 커밋 ac4795f333: fix(datamodel): keep the extension of a stream name that starts with a dot (#5698)",
+      "track": "오픈소스 프로젝트",
+      "uid": "3cb6180fbf6a969f857d2eda",
+      "url": "https://github.com/docling-project/docling/commit/ac4795f333839d2a76098f38a9015b9880d8f097"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:31:37Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(csv): keep colons in single-column values (#5671)",
+      "title": "docling-project/docling 커밋 1e2e0d5290: fix(csv): keep colons in single-column values (#5671)",
+      "track": "오픈소스 프로젝트",
+      "uid": "bd6e2d066e8e4ddc963e690e",
+      "url": "https://github.com/docling-project/docling/commit/1e2e0d5290f4d8c954b963a4549de15fb8ce3dff"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:25:48Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(ocr): name the candidates when auto OCR finds no engine (#5691)",
+      "title": "docling-project/docling 커밋 ddde07545d: fix(ocr): name the candidates when auto OCR finds no engine (#5691)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d746993d92727684419251d3",
+      "url": "https://github.com/docling-project/docling/commit/ddde07545dda4400f621a29db74c14c52d057afd"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:11:30Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(office): emit math-mode LaTeX for OMML symbols (#5667)",
+      "title": "docling-project/docling 커밋 8acb8dfc0d: fix(office): emit math-mode LaTeX for OMML symbols (#5667)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d997f4d3529a3eb9a9ed3754",
+      "url": "https://github.com/docling-project/docling/commit/8acb8dfc0d2a2f4c3f0c437d06a580397ef8ff4a"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:10:39Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(utils): raise on HTTP error responses in download_url_with_progress (#5661)",
+      "title": "docling-project/docling 커밋 00b3efefe1: fix(utils): raise on HTTP error responses in download_url_with_progress (#5661)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d2a25754762b162cffc5c649",
+      "url": "https://github.com/docling-project/docling/commit/00b3efefe1f9b1347237380fd2d5889e9f824ac0"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:07:33Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(ods): forward image_loader when converting ODS table cells (#5659)",
+      "title": "docling-project/docling 커밋 fbd5c8598b: fix(ods): forward image_loader when converting ODS table cells (#5659)",
+      "track": "오픈소스 프로젝트",
+      "uid": "3c4728964d0389990233beae",
+      "url": "https://github.com/docling-project/docling/commit/fbd5c8598b566720690576ac5456640b22094108"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:02:21Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pptx): map Symbol font characters to Unicode (#5655)",
+      "title": "docling-project/docling 커밋 52c3ecf989: fix(pptx): map Symbol font characters to Unicode (#5655)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d41e0fe797505fa48e030dee",
+      "url": "https://github.com/docling-project/docling/commit/52c3ecf989ef950ce5f8cb1d2cf9e0cc1419bb1b"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T15:01:41Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(service): check the URL path when rejecting ZIP HTTP sources (#5648)",
+      "title": "docling-project/docling 커밋 cf6b30991c: fix(service): check the URL path when rejecting ZIP HTTP sources (#5648)",
+      "track": "오픈소스 프로젝트",
+      "uid": "178980ed72207cbb7ca2e439",
+      "url": "https://github.com/docling-project/docling/commit/cf6b30991c65728a2779fc36b29c1c622ba77df9"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T14:57:51Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "docs: fix the EasyOCR options link in the FAQ (#5651)",
+      "title": "docling-project/docling 커밋 7d96546387: docs: fix the EasyOCR options link in the FAQ (#5651)",
+      "track": "오픈소스 프로젝트",
+      "uid": "e140c71407e6876e200f1a79",
+      "url": "https://github.com/docling-project/docling/commit/7d96546387081e8fc66987b09aa7f4cdbaf6855b"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T14:52:25Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(backend): handle case-insensitive URI schemes in ImageResourceLoader (#5637)",
+      "title": "docling-project/docling 커밋 d32ea88e85: fix(backend): handle case-insensitive URI schemes in ImageResourceLoader (#5637)",
+      "track": "오픈소스 프로젝트",
+      "uid": "69f40e072cb48041c89783d1",
+      "url": "https://github.com/docling-project/docling/commit/d32ea88e8513cb65f0085fb41b4e3a81da31d17f"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T14:51:04Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(vlm): report a repetition stop as a partial success (#5621)",
+      "title": "docling-project/docling 커밋 ea65b0b5e5: fix(vlm): report a repetition stop as a partial success (#5621)",
+      "track": "오픈소스 프로젝트",
+      "uid": "8d8970d765b3a065b7d7e88c",
+      "url": "https://github.com/docling-project/docling/commit/ea65b0b5e533aa43a2f14dd3bf982e6512b974f0"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T14:49:20Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(epub): read file names stored as UTF-8 without the ZIP UTF-8 flag (#5618)",
+      "title": "docling-project/docling 커밋 1ff6fd5d8b: fix(epub): read file names stored as UTF-8 without the ZIP UTF-8 flag (#5618)",
+      "track": "오픈소스 프로젝트",
+      "uid": "72e60780ee267496fd0c1e09",
+      "url": "https://github.com/docling-project/docling/commit/1ff6fd5d8b70a36dab8afca67d96290a9a992dea"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T14:47:14Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pdf): keep a line-final hyphen before a capitalized continuation (#5593)",
+      "title": "docling-project/docling 커밋 26de1238b9: fix(pdf): keep a line-final hyphen before a capitalized continuation (#5593)",
+      "track": "오픈소스 프로젝트",
+      "uid": "07b292673ca903df9099ecdd",
+      "url": "https://github.com/docling-project/docling/commit/26de1238b919bc69f842dd7bef09aae5f3f5e982"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T13:15:52Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(nemotron): keep dash-only and blank rows in chart data tables (#5613)",
+      "title": "docling-project/docling 커밋 1fdad13da2: fix(nemotron): keep dash-only and blank rows in chart data tables (#5613)",
+      "track": "오픈소스 프로젝트",
+      "uid": "a7b536ba68aba6178f65fa4c",
+      "url": "https://github.com/docling-project/docling/commit/1fdad13da2cee75945a4eacd9c6b9c4511e0d268"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T13:13:48Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(media): parse URL paths and MIME case in media_kind (#5596)",
+      "title": "docling-project/docling 커밋 491856ad87: fix(media): parse URL paths and MIME case in media_kind (#5596)",
+      "track": "오픈소스 프로젝트",
+      "uid": "b4ed90ed4e9fcd6a37535270",
+      "url": "https://github.com/docling-project/docling/commit/491856ad87f6d6c228d4408f176e51bda71dee38"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T13:03:35Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "feat(asr): add a preset registry and per-request ASR options (#5546)",
+      "title": "docling-project/docling 커밋 54bf06cba7: feat(asr): add a preset registry and per-request ASR options (#5546)",
+      "track": "오픈소스 프로젝트",
+      "uid": "5eafaee7c9588ea4f0ee8d8d",
+      "url": "https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T12:00:28Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(heading-hierarchy): place unnumbered headings on the numbering scale (#5793)",
+      "title": "docling-project/docling 커밋 766a0348c1: fix(heading-hierarchy): place unnumbered headings on the numbering scale (#5793)",
+      "track": "오픈소스 프로젝트",
+      "uid": "179f34ac9088d320bd20ccda",
+      "url": "https://github.com/docling-project/docling/commit/766a0348c1984c203904365b92ce429149ee1ef3"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T11:44:01Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(email): recover .msg bodies in code pages 950 and 874 (#5624)",
+      "title": "docling-project/docling 커밋 9afed10517: fix(email): recover .msg bodies in code pages 950 and 874 (#5624)",
+      "track": "오픈소스 프로젝트",
+      "uid": "fdce83a5f2ddae84085e4755",
+      "url": "https://github.com/docling-project/docling/commit/9afed1051714dee31a50572da7742eb73bf4c807"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T11:42:37Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "feat(iwork): read text boxes and cell comments in Numbers (#5771)",
+      "title": "docling-project/docling 커밋 364924e576: feat(iwork): read text boxes and cell comments in Numbers (#5771)",
+      "track": "오픈소스 프로젝트",
+      "uid": "fe67a32a4f24bed65ba6faa9",
+      "url": "https://github.com/docling-project/docling/commit/364924e5766a58c20ec6ac01cf45532c3f4a5f51"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-08T11:42:34Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pptx): skip empty paragraphs in lists (#5668)",
+      "title": "docling-project/docling 커밋 404cb0cc5d: fix(pptx): skip empty paragraphs in lists (#5668)",
+      "track": "오픈소스 프로젝트",
+      "uid": "e85c59d3d1fac84e42530314",
+      "url": "https://github.com/docling-project/docling/commit/404cb0cc5d999998f5c4027d012abe041380ea91"
+    }
+  ],
+  "monitor_id": "finance-tax-accounting-ai",
+  "schema_version": 2
+}
