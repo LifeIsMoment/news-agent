@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T11:55:34Z",
+  "generated_at": "2026-12-12T12:20:07Z",
   "health": [
     {
       "count": 0,
@@ -17,14 +17,14 @@
       "source": "KR-AI-TAX-PRODUCT"
     },
     {
-      "count": 2,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
       "source": "KR-AI-ACCOUNTING-PRODUCT"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -45,7 +45,7 @@
       "source": "GLOBAL-TAX-AI-PRODUCT"
     },
     {
-      "count": 4,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -59,18 +59,11 @@
       "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
     },
     {
-      "count": 1,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "GLOBAL-AUDIT-AI"
-    },
-    {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "GLOBAL-FINANCE-AGENT"
+      "source": "GLOBAL-AUDIT-AI"
     },
     {
       "count": 0,
@@ -84,17 +77,17 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
+      "source": "GLOBAL-FINANCE-AGENT"
     },
     {
-      "count": 4,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "TAX-VENDOR-WATCH"
+      "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
     },
     {
-      "count": 2,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -105,10 +98,10 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-NTS-AI"
+      "source": "TAX-VENDOR-WATCH"
     },
     {
-      "count": 4,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -122,7 +115,7 @@
       "source": "FINANCE-AI-BENCHMARK-NEWS"
     },
     {
-      "count": 2,
+      "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
@@ -140,14 +133,7 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-OPENDART-API"
-    },
-    {
-      "count": 0,
-      "detail": "",
-      "group": "뉴스·공식기관",
-      "ok": true,
-      "source": "KR-KASB-STANDARDS"
+      "source": "KR-NTS-AI"
     },
     {
       "count": 0,
@@ -161,14 +147,14 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-PIPC-FINANCE-AI"
+      "source": "KR-KASB-STANDARDS"
     },
     {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "KR-LAW-OPEN-API"
+      "source": "KR-OPENDART-API"
     },
     {
       "count": 0,
@@ -182,7 +168,21 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
+      "source": "KR-LAW-OPEN-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
       "source": "US-IRS-TREASURY-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-PIPC-FINANCE-AI"
     },
     {
       "count": 0,
@@ -203,14 +203,14 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "IFRS-EFRAG-DIGITAL"
+      "source": "OECD-TAX-AI"
     },
     {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "OECD-TAX-AI"
+      "source": "IFRS-EFRAG-DIGITAL"
     },
     {
       "count": 0,
@@ -224,14 +224,14 @@
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "JP-TAX-ACCOUNTING-AI"
+      "source": "CN-TAX-FINANCE-AI"
     },
     {
       "count": 0,
       "detail": "",
       "group": "뉴스·공식기관",
       "ok": true,
-      "source": "CN-TAX-FINANCE-AI"
+      "source": "JP-TAX-ACCOUNTING-AI"
     },
     {
       "count": 0,
@@ -252,7 +252,7 @@
       "detail": "",
       "group": "논문",
       "ok": true,
-      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
+      "source": "ARXIV-INVOICE-DOCUMENT-AI"
     },
     {
       "count": 0,
@@ -273,7 +273,14 @@
       "detail": "",
       "group": "논문",
       "ok": true,
-      "source": "ARXIV-INVOICE-DOCUMENT-AI"
+      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "xaikorea/taxia"
     },
     {
       "count": 1,
@@ -283,14 +290,7 @@
       "source": "AI4Finance-Foundation/FinGPT"
     },
     {
-      "count": 1,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "AI4Finance-Foundation/FinRobot"
-    },
-    {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
@@ -301,7 +301,7 @@
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "xaikorea/taxia"
+      "source": "AI4Finance-Foundation/FinRobot"
     },
     {
       "count": 0,
@@ -318,25 +318,18 @@
       "source": "OpenBB-finance/agents-for-openbb"
     },
     {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PolicyEngine/policyengine-core"
+    },
+    {
       "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
       "source": "patronus-ai/financebench"
-    },
-    {
-      "count": 0,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "openfisca/openfisca-core"
-    },
-    {
-      "count": 74,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "PolicyEngine/policyengine-core"
     },
     {
       "count": 1,
@@ -346,28 +339,14 @@
       "source": "OpenBB-finance/OpenBB"
     },
     {
-      "count": 72,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "frappe/erpnext"
+      "source": "openfisca/openfisca-core"
     },
     {
-      "count": 7,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "docling-project/docling"
-    },
-    {
-      "count": 1,
-      "detail": "",
-      "group": "GitHub 고정 추적",
-      "ok": true,
-      "source": "PaddlePaddle/PaddleOCR"
-    },
-    {
-      "count": 1,
+      "count": 0,
       "detail": "",
       "group": "GitHub 고정 추적",
       "ok": true,
@@ -376,9 +355,23 @@
     {
       "count": 0,
       "detail": "",
-      "group": "GitHub 신규 발견",
+      "group": "GitHub 고정 추적",
       "ok": true,
-      "source": "GITHUB-TAX-AI-DISCOVERY"
+      "source": "docling-project/docling"
+    },
+    {
+      "count": 4,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/erpnext"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PaddlePaddle/PaddleOCR"
     },
     {
       "count": 0,
@@ -386,6 +379,13 @@
       "group": "GitHub 신규 발견",
       "ok": true,
       "source": "GITHUB-ACCOUNTING-AI-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "taxia-core"
     },
     {
       "count": 1,
@@ -399,28 +399,21 @@
       "detail": "",
       "group": "PyPI",
       "ok": true,
-      "source": "taxia-core"
+      "source": "openbb"
     },
     {
       "count": 0,
       "detail": "",
       "group": "PyPI",
       "ok": true,
-      "source": "openbb"
-    },
-    {
-      "count": 8,
-      "detail": "",
-      "group": "PyPI",
-      "ok": true,
       "source": "policyengine-core"
     },
     {
-      "count": 1,
+      "count": 0,
       "detail": "",
-      "group": "GitHub 신규 발견",
+      "group": "PyPI",
       "ok": true,
-      "source": "GITHUB-INVOICE-AGENT-DISCOVERY"
+      "source": "docling"
     },
     {
       "count": 0,
@@ -439,9 +432,9 @@
     {
       "count": 0,
       "detail": "",
-      "group": "PyPI",
+      "group": "GitHub 신규 발견",
       "ok": true,
-      "source": "docling"
+      "source": "GITHUB-TAX-AI-DISCOVERY"
     },
     {
       "count": 0,
@@ -449,6 +442,13 @@
       "group": "공식 규정 API",
       "ok": true,
       "source": "US-FEDERAL-REGISTER-FINANCE-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-INVOICE-AGENT-DISCOVERY"
     },
     {
       "count": 0,
