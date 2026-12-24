@@ -1,0 +1,2738 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:51:49Z",
+  "health": [
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AI-ACCOUNTING-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "DIRECT-TAXIA-CLOA"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AI-TAX-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-TAX-AI-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-ACCOUNTING-AI-PRODUCT"
+    },
+    {
+      "count": 6,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AUDIT-AI"
+    },
+    {
+      "count": 9,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-FINANCE-CFO-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-FINANCE-AGENT"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-AP-AR-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-FINANCE-MCP"
+    },
+    {
+      "count": 4,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "TAX-VENDOR-WATCH"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "ACCOUNTING-VENDOR-WATCH"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "FINANCE-AI-BENCHMARK-NEWS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-NTS-AI"
+    },
+    {
+      "count": 3,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "PROFESSIONAL-FIRMS-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-MOEF-TAX-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-OPENDART-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-KASB-STANDARDS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-FSC-FSS-AI-FINANCE"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-BOK-ECOS-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-LAW-OPEN-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-PIPC-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "US-SEC-PCAOB-FASB-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "IFRS-EFRAG-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "UK-HMRC-FRC-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "OECD-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "EU-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "JP-TAX-ACCOUNTING-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "CN-TAX-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-TAX-REASONING-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "US-IRS-TREASURY-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-ACCOUNTING-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-QA-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "xaikorea/taxia"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-INVOICE-DOCUMENT-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/agents-for-openbb"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/OpenBB"
+    },
+    {
+      "count": 78,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PolicyEngine/policyengine-core"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "patronus-ai/financebench"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "openfisca/openfisca-core"
+    },
+    {
+      "count": 5,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "docling-project/docling"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/books"
+    },
+    {
+      "count": 38,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/erpnext"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PaddlePaddle/PaddleOCR"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-TAX-AI-DISCOVERY"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-FINANCE-BENCHMARK-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openbb"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "taxia-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openfisca-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-ACCOUNTING-AI-DISCOVERY"
+    },
+    {
+      "count": 9,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "policyengine-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "paddleocr"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "docling"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 규정 API",
+      "ok": true,
+      "source": "US-FEDERAL-REGISTER-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-INVOICE-AGENT-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "OpenDART 개발가이드"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "국가법령정보 OPEN API 가이드"
+    }
+  ],
+  "items": [
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T21:46:11Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.49 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "2c40f7452111b76f0c786a59",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T20:31:51Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.48 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "11e58f916add55b87fc2d31c",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T19:08:22Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.47 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "4ae72993bbe095dc6bec5dc5",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T16:46:24Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.46 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "226889978079c1b6fa82d993",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T15:42:59Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.45 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "c27f7914bccd22c632693be1",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T10:26:42Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.49.49; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.49.44 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "4e8eaaa97de93aed0d931720",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_release",
+      "priority": "P1",
+      "published_at": "2026-12-23T16:20:21Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 56,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 GitHub 릴리스",
+      "summary": "### Fix * **xlsx:** Keep currency codes and units from number formats ([#6157](https://github.com/docling-project/docling/issues/6157)) ([`3b0ef65`](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0)) * **latex:** Read the two names of \\let ([#6179](https://github.com/docling-project/docling/issues/6179)) ([`497f633`](https://github.com/docling-project/docling/commit/497f63301e8b2869d6abae81f40dbae2cc3550c2)) * **pptx:** Map Symbol font characters in chart titles ([#6005](https://github.com/docling-project/docling/issues/6005)) ([`090c784`](https://github.com/docling-project/docling/commit/090c784658c79ca9caaab66fc4abbf55ea21d8c5)) * **xbrl:** Preserve reported fact dimensions ([#5969](https://github.com/docling-project/docling/issues/5969)) ([`7894468`](https://github.com/docling-project/docling/commit/789446850fc44f89f907d6941267c1c88603e691)) * **xbrl:** Refuse a malformed reference URL instead of aborting the load ([#5516](https://github.com/docling-project/docling/issues/5516)) ([`21103b7`](https://github.com/docling-project/docling/commit/21103b7cee765d54e070a1d04af859c0f9337330)) * **jats:** Preserve authored figure alternative text ([#5907](https://github.com/docling-project/docling/issues/5907)) ([`4f5052c`](https://github.com/docling-project/docling/commit/4f5052c6dd3e20824240cb2fa9b22b8fbfd91f8f)) * **jats:** Retain nested se…",
+      "title": "docling-project/docling 릴리스 v2.159.2",
+      "track": "오픈소스 프로젝트",
+      "uid": "a81ef4695c5db501a21fd664",
+      "url": "https://github.com/docling-project/docling/releases/tag/v2.159.2"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "중간~높음",
+      "evidence": "Google News RSS에서 공식 출처 도메인을 확인. 세부 내용은 연결된 1차 원문 검토 필요.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-22T21:05:26Z",
+      "query_names": [
+        "PROFESSIONAL-FIRMS-AI"
+      ],
+      "score": 47,
+      "source": "kpmg.com",
+      "source_type": "vendor_primary",
+      "status": "기업 공식 발표 색인",
+      "summary": "Reimagine Finance: The AI-Powered Future of Finance kpmg.com",
+      "title": "Reimagine Finance: The AI-Powered Future of Finance",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "c82c2c9fabc5139ca655c2b5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVV9JX2EwSURDTkVwRVQ2N2c3ZE5SaGtFcXdRakktd3E1SlJMRWdNTi1qXzh4TEtPOV9qdVdDZEp1eVUtSE9TT083SG9Jc1RXa05xZmc1a2oteUlhU3E3S2NJWjdHdmdoeTlqTmdFVW9lR0otb0VHWm1yNXBMZTdZa3lXOGtNazJvT01qMWE0TXkyUm9xc2ZSMTFvY1RmZVA3eUttck1nN3FoU1NQeHVTNFZQLXY3dXN3QUxsR3hvQVl0QQ?oc=5"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:23:48Z",
+      "query_names": [
+        "docling"
+      ],
+      "score": 52,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 2.159.2; Python 요구사항 <4.0,>=3.10; 배포 파일 2개.",
+      "title": "PyPI docling 2.159.2 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "eb39ca56947b00eaa80a6303",
+      "url": "https://pypi.org/project/docling/"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:46:37Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 50,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Explain the benchmark script's in-function yaml import",
+      "title": "PolicyEngine/policyengine-core 커밋 0a83936861: Explain the benchmark script's in-function yaml import",
+      "track": "오픈소스 프로젝트",
+      "uid": "6177e15109fe2778476178dd",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/0a83936861eca67af8593938de4f7cca4c34f2dc"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:39:56Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 50,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of variable, dataset, uprating and step-timing functions",
+      "title": "PolicyEngine/policyengine-core 커밋 e777484f75: Merge the splits of variable, dataset, uprating and step-timing functions",
+      "track": "오픈소스 프로젝트",
+      "uid": "228315a5bc543cf16d66732e",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/e777484f755c8029a51238ca4d92964f6666fa22"
+    },
+    {
+      "category": "논문·벤치마크",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "완전정답률, 인용 정확도, 수치 계산, 시점 적용, 재현성 등 평가체계 고도화에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_issue",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:01:25Z",
+      "query_names": [
+        "patronus-ai/financebench"
+      ],
+      "score": 49,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 이슈 활동",
+      "summary": "Hi, and thanks for FinanceBench! While building a small benchmark on the open source sample, I ran into two documentation mismatches and a missing license file. **What happens** - The README lists `evidence_doc_name` for evidence items, but `data/financebench_open_source.jsonl` uses `doc_name`. - The README lists `comany_sector_gics` (typo included), but `data/financebench_document_information.jsonl` uses `gics_sector`. - The repo has no LICENSE file, while the Hugging Face dataset card (`PatronusAI/financebench`) declares `cc-by-nc-4.0`. **Minimal repro** ```bash head -1 data/financebench_open_source.jsonl | python -c \"import json,sys; print(sorted(json.load(sys.stdin)['evidence'][0]))\" # ['doc_name', 'evidence_page_num', 'evidence_text', 'evidence_text_full_page'] head -1 data/financebench_document_information.jsonl | python -c \"import json,sys; print(sorted(json.load(sys.stdin)))\" # ['company', 'doc_link', 'doc_name', 'doc_period', 'doc_type', 'gics_sector'] ``` **Environment** README and data files on main (cc39aeb). **Suggested fix** Update the two field names in the README, and add a LICENSE file that matches the dataset card (CC BY-NC 4.0). Happy to open a PR for the README…",
+      "title": "patronus-ai/financebench 이슈 #22: README field names don't match the data files; add a LICENSE file",
+      "track": "오픈소스 프로젝트",
+      "uid": "e5fb6f18fd21c27b8811215e",
+      "url": "https://github.com/patronus-ai/financebench/issues/22"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-24T02:02:10Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-23T21:36:52Z; stars 42415; forks 13904; open issues 1720; archived False.",
+      "title": "frappe/erpnext 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "dd64d6ebe772affde652e890",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T21:36:46Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: post due depreciation before asset value adjustment (#71724)",
+      "title": "frappe/erpnext 커밋 33385231f7: fix: post due depreciation before asset value adjustment (#71724)",
+      "track": "오픈소스 프로젝트",
+      "uid": "37805d0d5319b1d01adc7a31",
+      "url": "https://github.com/frappe/erpnext/commit/33385231f7f9fb75b004e6ed1878eabab96c2de9"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T21:29:47Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 538eb4cd7d: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "135361e3e115205261ccd4af",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/538eb4cd7d3b741d31aed4586d3628bfe9207f42"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T20:32:33Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Make the measure test's stand-in take counted by keyword",
+      "title": "PolicyEngine/policyengine-core 커밋 73b16f86cc: Make the measure test's stand-in take counted by keyword",
+      "track": "오픈소스 프로젝트",
+      "uid": "7526bec9cf13566c61b4ab27",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/73b16f86ccf440628b83f9604643c83f737100d1"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T20:14:46Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 51c6f47a78: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "62f4bd75f74dbb0c629c7ef3",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/51c6f47a78431ebcb84641c0d266b426f6aba650"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T19:05:01Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: match fixed asset register chart periods by date (#72388)",
+      "title": "frappe/erpnext 커밋 d24959f575: fix: match fixed asset register chart periods by date (#72388)",
+      "track": "오픈소스 프로젝트",
+      "uid": "85a017085e20441c6c36f46c",
+      "url": "https://github.com/frappe/erpnext/commit/d24959f5756d6f8922cf99a083841611c24a5034"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T19:04:56Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(accounts): build period closing row from rounded profit and loss rows (#70281)",
+      "title": "frappe/erpnext 커밋 8e424aa909: fix(accounts): build period closing row from rounded profit and loss rows (#70281)",
+      "track": "오픈소스 프로젝트",
+      "uid": "5e9361cb08d09cd4173fd4e1",
+      "url": "https://github.com/frappe/erpnext/commit/8e424aa9095752e0422dded2221ec2b012a15ae3"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T19:04:50Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: validate fiscal year in process deferred accounting (#71261)",
+      "title": "frappe/erpnext 커밋 a9ce265eae: fix: validate fiscal year in process deferred accounting (#71261)",
+      "track": "오픈소스 프로젝트",
+      "uid": "dc24cce832f4f657bd02927b",
+      "url": "https://github.com/frappe/erpnext/commit/a9ce265eae4ee49e66170898ca60152aa72acf87"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T18:53:18Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#881) into the annotations branch",
+      "title": "PolicyEngine/policyengine-core 커밋 dd1e1c776c: Merge master (#881) into the annotations branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "06450e581dbf7b2d9778e178",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/dd1e1c776c1e2767da79d3aa7fdaa0b51a901ddf"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T18:46:05Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 71bbf82e79: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "a28c97ca5b4042acf344d263",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/71bbf82e79ffaacb6760a58be10dfe3b045e8cfb"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T18:45:15Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Apply a reform without copying the dates already read (#881)",
+      "title": "PolicyEngine/policyengine-core 커밋 bf9daacf33: Apply a reform without copying the dates already read (#881)",
+      "track": "오픈소스 프로젝트",
+      "uid": "8b9893b80f59aed24d4cfb4d",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/bf9daacf33c6057bd7e49317cd9d551e78ee98eb"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T17:18:26Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Make three new tests pass on Windows",
+      "title": "PolicyEngine/policyengine-core 커밋 ed59d9c188: Make three new tests pass on Windows",
+      "track": "오픈소스 프로젝트",
+      "uid": "a99410e38aa82e06b5745c6c",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/ed59d9c188e213d635323dfef49e4a6529b79e45"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T17:08:15Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Correct two things review round 3 found",
+      "title": "PolicyEngine/policyengine-core 커밋 4aa7fcada8: Correct two things review round 3 found",
+      "track": "오픈소스 프로젝트",
+      "uid": "87ec0a84dc6c322e6e9b4e0c",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/4aa7fcada8ac1ee444b14a332b5534424dfed40c"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:44:42Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#872, 1.5 · 17) into the annotations branch",
+      "title": "PolicyEngine/policyengine-core 커밋 755b826108: Merge master (#872, 1.5 · 17) into the annotations branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "56dedc424ade174e5dab082c",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/755b826108752f257ca133e55934d5cb996cecfd"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:43:54Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): allow turning off Maintain Stock when the item has no stock ledger or open quantity (#72719)",
+      "title": "frappe/erpnext 커밋 5322ed6507: fix(stock): allow turning off Maintain Stock when the item has no stock ledger or open quantity (#72719)",
+      "track": "오픈소스 프로젝트",
+      "uid": "9f57dc4e2f449ab45eaed403",
+      "url": "https://github.com/frappe/erpnext/commit/5322ed65070fe74ce6ba43590a7dd0872d8eaab9"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:31:10Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 143b61daca: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "b6dbd8b864180439f5c5a3f6",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/143b61daca15f4dcdec5f6e76d4640d0bc8268a4"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:22:55Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Tighten three annotations review round 1 noted",
+      "title": "PolicyEngine/policyengine-core 커밋 09ac95a39a: Tighten three annotations review round 1 noted",
+      "track": "오픈소스 프로젝트",
+      "uid": "56dd236e7ada2befaef97365",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/09ac95a39a385a8d06e6bdfa704d13deae3290f9"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:56:51Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Import importlib.metadata at the top of the template-values script",
+      "title": "PolicyEngine/policyengine-core 커밋 7809a349a4: Import importlib.metadata at the top of the template-values script",
+      "track": "오픈소스 프로젝트",
+      "uid": "790cca810b80f7b17476f1c1",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/7809a349a427c24308de1cd00d6aebc44afa5e8a"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:55:36Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Pass the dependency recorder one StoredValue for each stored value",
+      "title": "PolicyEngine/policyengine-core 커밋 fcbddfa4ee: Pass the dependency recorder one StoredValue for each stored value",
+      "track": "오픈소스 프로젝트",
+      "uid": "18246c59d6a401ac50dc98de",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/fcbddfa4eed70c77cc924316c4ebe7f0385b061a"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:54:15Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests of what the dependency recorder files for each stored value",
+      "title": "PolicyEngine/policyengine-core 커밋 93e34502b7: Add tests of what the dependency recorder files for each stored value",
+      "track": "오픈소스 프로젝트",
+      "uid": "1ec366d52b9e5f8dae7ac0c5",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/93e34502b75350bdc16646faf75ad51619eda9f6"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:50:12Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Group the side-run and side-environment arguments of compare-versions",
+      "title": "PolicyEngine/policyengine-core 커밋 8f6fde14ee: Group the side-run and side-environment arguments of compare-versions",
+      "track": "오픈소스 프로젝트",
+      "uid": "97cba42aedd55212f5e451a7",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/8f6fde14eef0692526507b45fc9306723106e2dc"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:48:45Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "List the split classes' new private methods in the members fixture",
+      "title": "PolicyEngine/policyengine-core 커밋 04ab1c460b: List the split classes' new private methods in the members fixture",
+      "track": "오픈소스 프로젝트",
+      "uid": "283ef23be7b033e366fff440",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/04ab1c460bcf003ec29316910b623c06e48af468"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:48:16Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of the version-comparison, test-runner and recorder functions",
+      "title": "PolicyEngine/policyengine-core 커밋 be7f94185f: Merge the splits of the version-comparison, test-runner and recorder functions",
+      "track": "오픈소스 프로젝트",
+      "uid": "2b296cbd7ec97125f8015a6b",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/be7f94185fad2d76d362ea747f9629d195307b42"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:43:16Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of the period and parameter functions",
+      "title": "PolicyEngine/policyengine-core 커밋 951c4758db: Merge the splits of the period and parameter functions",
+      "track": "오픈소스 프로젝트",
+      "uid": "907e7c904d93616ad8648bf3",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/951c4758db1b3bc7e53fa7e1fa3042cf2c3c462e"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:42:48Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix the complexity and Pylint findings in agent D's files",
+      "title": "PolicyEngine/policyengine-core 커밋 eb5eac8f17: Fix the complexity and Pylint findings in agent D's files",
+      "track": "오픈소스 프로젝트",
+      "uid": "95d18c61bca6f693db528175",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/eb5eac8f17af9c6dbdaddad2be855923f7951e9f"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:42:23Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of Simulation and SimulationBuilder methods",
+      "title": "PolicyEngine/policyengine-core 커밋 f6a9d59720: Merge the splits of Simulation and SimulationBuilder methods",
+      "track": "오픈소스 프로젝트",
+      "uid": "3a34f88e27dca5aaa482f6d0",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/f6a9d597209f06a03d92fe7bb66e3342cd7d1f3b"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:41:29Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of the holder, reform-application and clone methods",
+      "title": "PolicyEngine/policyengine-core 커밋 3ab6af5655: Merge the splits of the holder, reform-application and clone methods",
+      "track": "오픈소스 프로젝트",
+      "uid": "a284d9b97babf01887509394",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/3ab6af5655c06eb0984bb1b2893aa3784bc1c9da"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:40:49Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of the reform-matching, record and frame functions",
+      "title": "PolicyEngine/policyengine-core 커밋 d7f359fe54: Merge the splits of the reform-matching, record and frame functions",
+      "track": "오픈소스 프로젝트",
+      "uid": "d82153f5a3df0aaa99dafb7a",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/d7f359fe54c3f9b0289c50a17de98be52bc86168"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:40:20Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the splits of the scripts' and tools' long functions",
+      "title": "PolicyEngine/policyengine-core 커밋 3f143eb57f: Merge the splits of the scripts' and tools' long functions",
+      "track": "오픈소스 프로젝트",
+      "uid": "a82f8e6cb23a261b51cc9c22",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/3f143eb57fcec18895e6573e1de80496a9117909"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:38:44Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge the split long test functions and test helpers",
+      "title": "PolicyEngine/policyengine-core 커밋 2751f32bd9: Merge the split long test functions and test helpers",
+      "track": "오픈소스 프로젝트",
+      "uid": "1bb524097735d6c226b2d046",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/2751f32bd9581ea3b80d4b62dc364f46cc43a09b"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:37:53Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests that record what the functions this task splits return",
+      "title": "PolicyEngine/policyengine-core 커밋 7283076e2f: Add tests that record what the functions this task splits return",
+      "track": "오픈소스 프로젝트",
+      "uid": "95527f16b8ff16f4bd08f7b0",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/7283076e2f2073299eb2100d14711d0d5244dc6a"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:34:17Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Split the Simulation and SimulationBuilder methods Ruff finds too complex",
+      "title": "PolicyEngine/policyengine-core 커밋 77ba92f7a7: Split the Simulation and SimulationBuilder methods Ruff finds too complex",
+      "track": "오픈소스 프로젝트",
+      "uid": "ef8ff39b05dec6e28872f021",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/77ba92f7a732ac3171921d0ba6f403f0405ea4cf"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:31:42Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#868, 1.5 · 16) into the annotations branch",
+      "title": "PolicyEngine/policyengine-core 커밋 d220c37d0e: Merge master (#868, 1.5 · 16) into the annotations branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "c17ccfe7f341c330629afa2d",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/d220c37d0e4329cbd63c4d3f825063e0ec5d5317"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:31:41Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Split the holder, reform and clone methods Ruff finds too complex",
+      "title": "PolicyEngine/policyengine-core 커밋 1f1bcaa3d4: Split the holder, reform and clone methods Ruff finds too complex",
+      "track": "오픈소스 프로젝트",
+      "uid": "b88c917b8cbeadf43a3db87b",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/1f1bcaa3d47013d98bbdfc798a23b4047e17d0a9"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:27:23Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Record the results of the functions agent D splits",
+      "title": "PolicyEngine/policyengine-core 커밋 62e709b4e7: Record the results of the functions agent D splits",
+      "track": "오픈소스 프로젝트",
+      "uid": "7e1d0f95cf8dfd2331451737",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/62e709b4e717391692d49956a3fad194b2aca5ea"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:25:56Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 18c1112d15: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "aa73d7acb9b16e90da5141da",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/18c1112d15626ea84f3c9aeb66c6505bbc9a7c68"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:25:14Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix Ruff's complexity and Pylint findings in agent B's files",
+      "title": "PolicyEngine/policyengine-core 커밋 23676a9de3: Fix Ruff's complexity and Pylint findings in agent B's files",
+      "track": "오픈소스 프로젝트",
+      "uid": "8fc52feee1591b742606dff2",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/23676a9de32351b2c79758c0a360bc502d8d2951"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:21:17Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests of what Simulation construction, branching, sampling and building return",
+      "title": "PolicyEngine/policyengine-core 커밋 ead94aafe2: Add tests of what Simulation construction, branching, sampling and building return",
+      "track": "오픈소스 프로젝트",
+      "uid": "166084303c8e196fb037ab77",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/ead94aafe21269368255845bf210dcbdf9355010"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:21:10Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Split long test functions and test helpers into smaller helpers",
+      "title": "PolicyEngine/policyengine-core 커밋 007547c686: Split long test functions and test helpers into smaller helpers",
+      "track": "오픈소스 프로젝트",
+      "uid": "48c381138fe0648b80ae334a",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/007547c68669e16e12afeaa61420827f7e88d449"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:19:54Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests that record the results of functions this task splits",
+      "title": "PolicyEngine/policyengine-core 커밋 d909eab5ab: Add tests that record the results of functions this task splits",
+      "track": "오픈소스 프로젝트",
+      "uid": "4ca3076f9e47086ae1938e3c",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/d909eab5aba728f538bb2097cdc9a2cc58c8b02f"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:18:46Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests of results for reform matching, records and current-law values",
+      "title": "PolicyEngine/policyengine-core 커밋 3cf8c2e338: Add tests of results for reform matching, records and current-law values",
+      "track": "오픈소스 프로젝트",
+      "uid": "cc99764f3be47889b0626b21",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/3cf8c2e33826f6e3178c2a60a9edb6f269dfe478"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:18:45Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add tests of the results of the holder and simulation methods to be split",
+      "title": "PolicyEngine/policyengine-core 커밋 e5f1b4da7b: Add tests of the results of the holder and simulation methods to be split",
+      "track": "오픈소스 프로젝트",
+      "uid": "4cfe7bda3334f7b40f4b53ff",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/e5f1b4da7be8a4bb45ed1d9c2a4c923d07c3f1c8"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:16:47Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Record the results of the functions agent B splits, before splitting them",
+      "title": "PolicyEngine/policyengine-core 커밋 0f1fe6dc0c: Record the results of the functions agent B splits, before splitting them",
+      "track": "오픈소스 프로젝트",
+      "uid": "9b0951844ed1e5e5982365db",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/0f1fe6dc0c13c938610eed51d5a615b57080fa76"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:15:54Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Record what the scripts' long functions return before splitting them",
+      "title": "PolicyEngine/policyengine-core 커밋 77f74eb9da: Record what the scripts' long functions return before splitting them",
+      "track": "오픈소스 프로젝트",
+      "uid": "52dbf9675cc8e2df07797637",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/77f74eb9dabfd8b09dd510204aecfe7f21d05210"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:12:51Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: include loyalty amount in paid amount on sales invoice save (#71711)",
+      "title": "frappe/erpnext 커밋 e8178ccbdb: fix: include loyalty amount in paid amount on sales invoice save (#71711)",
+      "track": "오픈소스 프로젝트",
+      "uid": "47ea5490c51bb8fb86088c6d",
+      "url": "https://github.com/frappe/erpnext/commit/e8178ccbdb3f021636f43a4f0e7c47d9ea9218d6"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:12:45Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: reset currency and price list when the party changes (#71717)",
+      "title": "frappe/erpnext 커밋 c73ca54162: fix: reset currency and price list when the party changes (#71717)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d5afa929837ed3afb077c7e2",
+      "url": "https://github.com/frappe/erpnext/commit/c73ca54162794b7e1bbb33870011167c1b4b4dd3"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:12:40Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: allow a subcontract return against a closed order (#72680)",
+      "title": "frappe/erpnext 커밋 c042852999: fix: allow a subcontract return against a closed order (#72680)",
+      "track": "오픈소스 프로젝트",
+      "uid": "c57e3ca377a11147d8c80519",
+      "url": "https://github.com/frappe/erpnext/commit/c042852999a6ababb38dd958798359201c1ea0d6"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:12:36Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): include child warehouses in batch-wise balance history closing balances (#72498)",
+      "title": "frappe/erpnext 커밋 1660d28b52: fix(stock): include child warehouses in batch-wise balance history closing balances (#72498)",
+      "track": "오픈소스 프로젝트",
+      "uid": "460fb20ed253a5bbaedaebc9",
+      "url": "https://github.com/frappe/erpnext/commit/1660d28b52ac3b0938bd932461d8983b6042bd94"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:11:12Z",
+      "query_names": [
+        "frappe/books"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-10-02T10:56:40Z; stars 5018; forks 1185; open issues 142; archived True.",
+      "title": "frappe/books 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "c2671ff316d678d3fc1be1c5",
+      "url": "https://github.com/frappe/books"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:07:12Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): check batch expiry inside the serial query when auto picking serials (#72706)",
+      "title": "frappe/erpnext 커밋 870411cae1: fix(stock): check batch expiry inside the serial query when auto picking serials (#72706)",
+      "track": "오픈소스 프로젝트",
+      "uid": "b835038e9767ff1e7de7bace",
+      "url": "https://github.com/frappe/erpnext/commit/870411cae1834b648593f85cf6cb7517e8674344"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:07:05Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): allow Job Card completed quantity within the overproduction percentage (#72741)",
+      "title": "frappe/erpnext 커밋 5a875bb6c9: fix(manufacturing): allow Job Card completed quantity within the overproduction percentage (#72741)",
+      "track": "오픈소스 프로젝트",
+      "uid": "26a9e14d9cc27736b7ac954e",
+      "url": "https://github.com/frappe/erpnext/commit/5a875bb6c9eb2ceb727ae1bf2e50975f50eefbe5"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:06:59Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): name the warehouse and item in the group warehouse error (#72734)",
+      "title": "frappe/erpnext 커밋 9f3d5eb2ba: fix(stock): name the warehouse and item in the group warehouse error (#72734)",
+      "track": "오픈소스 프로젝트",
+      "uid": "2f299cb284aadf27e1403b03",
+      "url": "https://github.com/frappe/erpnext/commit/9f3d5eb2badcb991e567286a03333db944cd9702"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:06:54Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): use the item's default warehouse for the finished good fetched from a BOM (#72662)",
+      "title": "frappe/erpnext 커밋 ed9bd3a503: fix(stock): use the item's default warehouse for the finished good fetched from a BOM (#72662)",
+      "track": "오픈소스 프로젝트",
+      "uid": "4e849a30e030f4196e758786",
+      "url": "https://github.com/frappe/erpnext/commit/ed9bd3a503115592b4e5cbd57f67e98804c9d1a2"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T15:06:45Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: keep asset value after depreciation on the default finance book after value adjustment (#71726)",
+      "title": "frappe/erpnext 커밋 9338c1c2c0: fix: keep asset value after depreciation on the default finance book after value adjustment (#71726)",
+      "track": "오픈소스 프로젝트",
+      "uid": "4dcbded74645a6a863e268b6",
+      "url": "https://github.com/frappe/erpnext/commit/9338c1c2c042c23368076ccc636fd8a8d4b02ad4"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T13:46:33Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#864, #875) into the bug-risk families branch",
+      "title": "PolicyEngine/policyengine-core 커밋 ce5383f9de: Merge master (#864, #875) into the bug-risk families branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "9222ebe12e0c886c8f1f23c8",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/ce5383f9de41f8933581490cdf68963dde509431"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T13:40:35Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#864, #875) into the annotations branch",
+      "title": "PolicyEngine/policyengine-core 커밋 e3da305daa: Merge master (#864, #875) into the annotations branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "625ce86f83853d61d14b96a2",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/e3da305daa892a45d1720a7c66f85c6d31c9986e"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T10:32:47Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(support): show status column in the Open issue layout (#67741)",
+      "title": "frappe/erpnext 커밋 fc7d31b294: fix(support): show status column in the Open issue layout (#67741)",
+      "track": "오픈소스 프로젝트",
+      "uid": "784895f452dd5cfd7ad98096",
+      "url": "https://github.com/frappe/erpnext/commit/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T10:12:37Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 83a09191fc: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "b22c7e49c0dbf99e4a9bf1cd",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/83a09191fc9ed0c5f9552b8285f72f5b5f1ea6e5"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T10:12:11Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Keep each person's input when their periods differ (#875)",
+      "title": "PolicyEngine/policyengine-core 커밋 e4f9c4ec88: Keep each person's input when their periods differ (#875)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d3e02770c6af85005c561d0b",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/e4f9c4ec88505cc77db23af4dee01294204b88e4"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T09:56:35Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "feat: supplier portal (#63865)",
+      "title": "frappe/erpnext 커밋 da3a24b899: feat: supplier portal (#63865)",
+      "track": "오픈소스 프로젝트",
+      "uid": "7ca9fe55e4e38c3e3f97e3ec",
+      "url": "https://github.com/frappe/erpnext/commit/da3a24b8998337f95e0bab687f2f20c2e85a2e9f"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T09:46:29Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(accounts-receivable): show draft payments in separate PDC (Draft) columns (#72572)",
+      "title": "frappe/erpnext 커밋 61203f484d: fix(accounts-receivable): show draft payments in separate PDC (Draft) columns (#72572)",
+      "track": "오픈소스 프로젝트",
+      "uid": "8a7bc4828be5a4d08a4f8a9c",
+      "url": "https://github.com/frappe/erpnext/commit/61203f484d2c9d518d4d25ddbc0f06f26dd48c9c"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T09:26:35Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: keep fiscal year opening value for written down value reschedule (#71689)",
+      "title": "frappe/erpnext 커밋 baceba368b: fix: keep fiscal year opening value for written down value reschedule (#71689)",
+      "track": "오픈소스 프로젝트",
+      "uid": "15d57448aa0db6801c86f417",
+      "url": "https://github.com/frappe/erpnext/commit/baceba368b0d2b872c329c8b2a4f32bc592a0245"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T06:20:17Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: set the conversion factor on the changed row in update items (#72657)",
+      "title": "frappe/erpnext 커밋 70d2c8602d: fix: set the conversion factor on the changed row in update items (#72657)",
+      "track": "오픈소스 프로젝트",
+      "uid": "4f9234573755a424f3ea0405",
+      "url": "https://github.com/frappe/erpnext/commit/70d2c8602d61af1e25c5da3028c008ec422f6ddf"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-23T06:20:13Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test(gross profit): commit the deletion of the Sales Invoice dimension (#72607)",
+      "title": "frappe/erpnext 커밋 e5dbd4974e: test(gross profit): commit the deletion of the Sales Invoice dimension (#72607)",
+      "track": "오픈소스 프로젝트",
+      "uid": "832d1cfc38f996e57ccde7f8",
+      "url": "https://github.com/frappe/erpnext/commit/e5dbd4974e61ce1bd705e4be91ae840efed58b2a"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T21:27:16Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Correct two annotations that review round 1 found too narrow",
+      "title": "PolicyEngine/policyengine-core 커밋 4154c15a6c: Correct two annotations that review round 1 found too narrow",
+      "track": "오픈소스 프로젝트",
+      "uid": "32b0ea7b6f0bea7fbc160edf",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/4154c15a6c7203411e0f93d22ee31b56c6ce983d"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:56:47Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#848, 1.5 · 15) into the annotations branch",
+      "title": "PolicyEngine/policyengine-core 커밋 3604302256: Merge master (#848, 1.5 · 15) into the annotations branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "8f8becf9f8d30bfce1b3783d",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/360430225602e0fb378b6463f38eccc411af6924"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:50:37Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Annotate core's functions and scripts (Ruff's ANN family)",
+      "title": "PolicyEngine/policyengine-core 커밋 b1ea39b00b: Annotate core's functions and scripts (Ruff's ANN family)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d099369cff57444bc1d07fd9",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/b1ea39b00b408ab5c4088e786cfbe1ef9af67527"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:45:15Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix the three bugs the new tests show",
+      "title": "PolicyEngine/policyengine-core 커밋 09ff8a9097: Fix the three bugs the new tests show",
+      "track": "오픈소스 프로젝트",
+      "uid": "ed764801fa6cf085fc120f8d",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/09ff8a9097841f4374a55926f39cb86fd81f9199"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:44:31Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Add failing tests for three bugs that annotating core found",
+      "title": "PolicyEngine/policyengine-core 커밋 bf0dddcf72: Add failing tests for three bugs that annotating core found",
+      "track": "오픈소스 프로젝트",
+      "uid": "d7b5c629524f5a4496b2bf24",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/bf0dddcf7290fbef4ae8a0ce01e58eaebce16b8a"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:34:14Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#848, 1.5 · 15) into the bug-risk families branch",
+      "title": "PolicyEngine/policyengine-core 커밋 96b93f2b53: Merge master (#848, 1.5 · 15) into the bug-risk families branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "b26061cebfa24c427b88cd99",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/96b93f2b538fca45ffa5e30aa7756865b827690d"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T20:31:49Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Move Holder.create_disk_storage into _HolderStorage, moving code only",
+      "title": "PolicyEngine/policyengine-core 커밋 fb5c6168de: Move Holder.create_disk_storage into _HolderStorage, moving code only",
+      "track": "오픈소스 프로젝트",
+      "uid": "2101b782499bee209c016a5e",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/fb5c6168de47c179fabc5202c5a37fac5de77bf0"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-22T19:35:44Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge master (#865, 1.5 · 14) into the bug-risk families branch",
+      "title": "PolicyEngine/policyengine-core 커밋 891fc6e581: Merge master (#865, 1.5 · 14) into the bug-risk families branch",
+      "track": "오픈소스 프로젝트",
+      "uid": "f21ee7f5888de728109574eb",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/891fc6e5816606aa9473940ba855fd01311c5d98"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-23T04:14:55Z",
+      "query_names": [
+        "KR-AUDIT-AI"
+      ],
+      "score": 46,
+      "source": "Cryptopolitan",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "텔로스, 2320만 TLOS 해킹으로 감사 사각지대 드러나자 AI 교차 검증 도입 Cryptopolitan",
+      "title": "텔로스, 2320만 TLOS 해킹으로 감사 사각지대 드러나자 AI 교차 검증 도입",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "82f00b1376004b315d288165",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDVLWHRlX2xwX0FRem9zeGlPS1cxYldzRW1Wd3Rlbk5pVGdTR1NLT3p4YVVUYjFJWUNHb250aVlBQ1U0bWNDZ3BtM2xkZkJUYUxhNjlMdWpWQkZDcUhWSzBfcm15czZOODVLVzdyUDBOdlE1UE8talA1d3FfSzdlRnQ4WUdoX25BTERxdHFId0cxaWlmUnh0WUtybEVOY0UwOUJhX2J1OHRLdkxIN2xOMw?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-23T06:10:04Z",
+      "query_names": [
+        "KR-AUDIT-AI"
+      ],
+      "score": 42,
+      "source": "데일리연합",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "[기획] AI 안전평가의 신뢰는 누가 검증하나…성능 경쟁 뒤에 선 감사의 과제 데일리연합",
+      "title": "[기획] AI 안전평가의 신뢰는 누가 검증하나…성능 경쟁 뒤에 선 감사의 과제",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "79d39a67f00574934f143bc2",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CeVplQTNRdXdRMXVPa2Y3ZGNYOWRmeHRjMGZGem5PbUc2d2p1XzRfT3NTLTd0TTRNSUtBQlE4Y1RzUGQ4alhfWHA4ckwtYl9nSjJvYUpLQVY0WHZtdU16OA?oc=5"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-23T16:51:34Z",
+      "query_names": [
+        "TAX-VENDOR-WATCH"
+      ],
+      "score": 38,
+      "source": "AD HOC NEWS",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Wolters Kluwer stock: Doximity expands AI partnership AD HOC NEWS",
+      "title": "Wolters Kluwer stock: Doximity expands AI partnership",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "3c4ecd434b863e288ad57101",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWklRWURXckJqT3BiYkhzWGVzXzhIS1dNeHRiZ3JEeXNnVWJya1NZVVBrTmJrNFY1QnhJcWR5TU5EREJVb2hWZGNobFZiNjc1SHA4Z2VJenNDS2tQMm9KZkZzXzBILV9jRU00SktTTE5FN3Ytb0lHb21CdEFnTmVFQTFpdzM1U2M4U3pQTmFSZlFJSVNjYWtJWG5XTkd0QmRpMUxoVk1vaXg0X0Q5VVFDcVF0TVBFdw?oc=5"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-23T13:28:00Z",
+      "query_names": [
+        "KR-AI-TAX-PRODUCT"
+      ],
+      "score": 35,
+      "source": "베리타스알파",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "세종사이버대 AI세무회계학과 'AI가 바꾸는 부의 지도' 특강 개최.. '2027년 경제/산업 전망과 개인 경쟁력 전략 제시' 베리타스알파",
+      "title": "세종사이버대 AI세무회계학과 'AI가 바꾸는 부의 지도' 특강 개최.. '2027년 경제/산업 전망과 개인 경쟁력 전략 제시'",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "778c6498979b994669cb0e84",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rOXpQenc4Vy05SXlzZjFNNnI0ZUdNem9hZzFhcmNtbFBzbUxWeTBoSXpkbGVBd0xRTUpGUURlUktQUmtQRjN1SmFDenpjWERKQmtCT2RoWDBISlpnQ0d5Y21memNjcjU4MEpSYw?oc=5"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-24T02:48:42Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRobot"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-15T14:52:38Z; stars 8644; forks 1468; open issues 91; archived False.",
+      "title": "AI4Finance-Foundation/FinRobot 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "a8c149ca08be42cee7413943",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "category": "재무분석·FP&A·CFO",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "재무 분석, 예산·현금흐름·예측, 경영 의사결정 품질과 검증 구조에 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-24T02:39:53Z",
+      "query_names": [
+        "OpenBB-finance/OpenBB"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-11-29T20:31:11Z; stars 76885; forks 8075; open issues 139; archived False.",
+      "title": "OpenBB-finance/OpenBB 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "00bc601d0921f440df7b01cd",
+      "url": "https://github.com/openbq-org/OpenBB"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-24T02:25:22Z",
+      "query_names": [
+        "PaddlePaddle/PaddleOCR"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-03T07:14:18Z; stars 94892; forks 11849; open issues 345; archived False.",
+      "title": "PaddlePaddle/PaddleOCR 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "a7e66102432f5fd1ec924549",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-24T02:17:36Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-23T16:20:20Z; stars 72376; forks 5728; open issues 1433; archived False.",
+      "title": "docling-project/docling 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "4874f4e1a30b39ead68be994",
+      "url": "https://github.com/docling-project/docling"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-24T01:46:35Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-15T23:10:08Z; stars 17382; forks 3700; open issues 330; archived False.",
+      "title": "AI4Finance-Foundation/FinRL 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "976267aa91fb011ef0b31c04",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-23T23:42:28Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL-Trading"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-09-18T01:13:20Z; stars 4053; forks 1163; open issues 57; archived False.",
+      "title": "AI4Finance-Foundation/FinRL-Trading 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "e56ada73002c9584986e06f0",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-23T23:41:14Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinGPT"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-15T14:22:13Z; stars 21849; forks 3089; open issues 51; archived False.",
+      "title": "AI4Finance-Foundation/FinGPT 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "5ed9eef0882b9e70cac3716f",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-23T18:06:02Z",
+      "query_names": [
+        "OpenBB-finance/agents-for-openbb"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-07-01T14:10:44Z; stars 418; forks 115; open issues 1; archived True.",
+      "title": "OpenBB-finance/agents-for-openbb 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "ea7480a32dc1abb1fec3eae3",
+      "url": "https://github.com/OpenBB-finance/agents-for-openbb"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-23T15:29:46Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): read the two names of \\let (#6179)",
+      "title": "docling-project/docling 커밋 497f63301e: fix(latex): read the two names of \\let (#6179)",
+      "track": "오픈소스 프로젝트",
+      "uid": "0cb7bc4f610876ef1cfd3d45",
+      "url": "https://github.com/docling-project/docling/commit/497f63301e8b2869d6abae81f40dbae2cc3550c2"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-23T07:36:48Z",
+      "query_names": [
+        "KR-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "리드경제",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "한국수자원공사·한국부동산원, 'AI 기반 예방 감사'로 국민 신뢰 한 차원 높인다 리드경제",
+      "title": "한국수자원공사·한국부동산원, 'AI 기반 예방 감사'로 국민 신뢰 한 차원 높인다",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "27e44683b2182b2c97de85a8",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMTFONDU1MExaVk9XcHF4ZHdxa3hzd2V4S2hzdmFLZG5hVHppdzgwRmEtTHNYYzE5bDh0N3RtYjdOczV5T3hqQmppeWlYYWM0YWxzY0k1Z2dQWUtiTHVYcXo1M0RRN2dqcFdPUnBWWFk?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-23T07:26:08Z",
+      "query_names": [
+        "KR-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "머니투데이",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "회계·내부통제도 구독시대 …회계법인 빅4, AI 신사업 잰걸음 머니투데이",
+      "title": "회계·내부통제도 구독시대 …회계법인 빅4, AI 신사업 잰걸음",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "fe937540f79b0e388a036e2a",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PNWVMYlMxUTVUaWpJUkg3bHhVdk9EYzAyeVlNQkR5Y0hKbTllSEpsdElqU21tTVNkbXhacG00OWVDVVo4elc1cVpJVmE2V05oaWpSOU9zY2xqSXRxWUJEMm9XaVhKNTVV0gFuQVVfeXFMTWMxaDM1NmRYMDJ6bUFKczFFdDdBclJoWHNJYjIzOXFld0RPU284c0VNczcxb1VRbGpxSUdNcEg5X1FhSHFMM0p2VHB2Wks4ZExtUjk5R212X1k3YjJsckdOaUpDaXhLejZWYUhfZ3c?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-23T04:14:55Z",
+      "query_names": [
+        "GLOBAL-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "Cryptopolitan",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Telos adds AI cross-checks after 23.2M TLOS exploit exposes audit blind spots Cryptopolitan",
+      "title": "Telos adds AI cross-checks after 23.2M TLOS exploit exposes audit blind spots",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "89f81beec9fe0a24582b197d",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaDBRSzhoek1iY1RUMWlFY2NXUzdXSWVfa2lRWWRmNDBrR1BXMU1VNkJwcTZIaV9oOEt6ak9jdXJKRlRyNkdJNFlmUDUzMWo2b0dSNThjdWh5Q2hxc1piYnhwLVliQWprMlNtcTJUYl85eXFBX29aSGtVMWVlc0RiVnFLMmxlNkJhMlQzWUpFZ25QRHFlUEFxUloyVEZiMnh3Qm11ZUlIcllpX0M2?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-22T20:25:27Z",
+      "query_names": [
+        "GLOBAL-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "The Defiant",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft The Defiant",
+      "title": "Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "763b46483eee2cbdefff5bf3",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEZmUmZ0VWdoblJhcURKa0xrcWxKVlBMbmE1Y1VoYzNQS1EtMUpuSUZNb1RRZXd1aE81Yy0yZ3I4Nl9GbTBwQlFwN2hVX2hVRjBlMWlpTGR4Q1puVXJjTFFUUlFLbVZqRGxCN1hjTkRleE80UzB5eXFLLWJZYmhJb2o5d29rX1Z6by1kNUVRSk5QSnk2UkJ3?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-23T23:58:29Z",
+      "query_names": [
+        "PROFESSIONAL-FIRMS-AI"
+      ],
+      "score": 33,
+      "source": "Compliance Week",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton Compliance Week",
+      "title": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "70d07199ea9eb90e6d18f438",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWGJocXRfaEsyU0dFYktVVU9jdFJxaVkwR2E1Y0t3dXJDczRGWU02ZGEtak1SSF9nMDR0Y01GalM1RzEwZ2ZPNmhuQ1ZBblNnb0N0eHRqYVM0cndHWFdNNXFsWjVTMFY4N1FkVmpMUi1reHBOV1FIUWNzcVI4ZGJVek9EXzZrOVZkMU1ldkMxRjVIeVhwQlRObXg1bnU0RExRR3BMSkduLXh2dHZ3NEQxY0ZpdjZ3cEdsZ1hLRHFhakhfdE5IcDNnQnVoU3JFWWFIZ21ka0t6cGRGQQ?oc=5"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-23T22:34:21Z",
+      "query_names": [
+        "TAX-VENDOR-WATCH"
+      ],
+      "score": 33,
+      "source": "MLQ.ai",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Canopy Growth CFO Thomas Stewart to depart Jan. 15; controller steps in MLQ.ai",
+      "title": "Canopy Growth CFO Thomas Stewart to depart Jan. 15; controller steps in",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "381803c2f07e3e1a3077c3f3",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDI0amxTRkI0V2VLMTcxaDhFMFc3OERzRXZ0WlVFWnRhQWR1ZHd5bmU2dnRmUFFzTlctN2NHT1VSN3plNWRCSGdNczNrVmtWNzN6dXFYQ0hpNi1QNDNqYVg1MVlYSnNrNlZ6Q3F4d0tsaTYwbGlMMTFKSUNrbGpRbnp1OHEtandNSVdaYVpvRnlqVF9y?oc=5"
+    }
+  ],
+  "monitor_id": "finance-tax-accounting-ai",
+  "schema_version": 2
+}
