@@ -28,14 +28,6 @@
   ],
   "history": [
     {
-      "actionable_items": 2,
-      "changes": [],
-      "date": "2026-11-25",
-      "noise_ratio": 0.0193,
-      "quality_score": 41,
-      "source_failure_ratio": 0.0
-    },
-    {
       "actionable_items": 1,
       "changes": [],
       "date": "2026-11-26",
@@ -266,9 +258,17 @@
       "noise_ratio": 0.0289,
       "quality_score": 40,
       "source_failure_ratio": 0.0
+    },
+    {
+      "actionable_items": 2,
+      "changes": [],
+      "date": "2026-12-25",
+      "noise_ratio": 0.034,
+      "quality_score": 40,
+      "source_failure_ratio": 0.0
     }
   ],
-  "last_tuned_at": "2026-12-24T03:11:55Z",
+  "last_tuned_at": "2026-12-25T03:01:16Z",
   "max_actions": 12,
   "max_age_days": 45,
   "max_external_reference_actions": 2,
