@@ -1,0 +1,2430 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:00:56Z",
+  "health": [
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "DIRECT-TAXIA-CLOA"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AI-TAX-PRODUCT"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-TAX-AI-PRODUCT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-ACCOUNTING-AI-PRODUCT"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-FINANCE-CFO-AI"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-CLOSE-RECONCILIATION-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-FINANCE-MCP"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-FINANCE-AI-GOVERNANCE"
+    },
+    {
+      "count": 7,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "TAX-VENDOR-WATCH"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-AI-ACCOUNTING-PRODUCT"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "ACCOUNTING-VENDOR-WATCH"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "GLOBAL-AP-AR-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-NTS-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-MOEF-TAX-DIGITAL"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "PROFESSIONAL-FIRMS-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-OPENDART-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "FINANCE-AI-BENCHMARK-NEWS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-KASB-STANDARDS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-LAW-OPEN-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-BOK-ECOS-API"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-PIPC-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "US-IRS-TREASURY-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "KR-FSC-FSS-AI-FINANCE"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "US-SEC-PCAOB-FASB-AI"
+    },
+    {
+      "count": 0,
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests",
+      "group": "뉴스·공식기관",
+      "ok": false,
+      "source": "GLOBAL-FINANCE-AGENT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "IFRS-EFRAG-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "OECD-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "UK-HMRC-FRC-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "EU-TAX-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "JP-TAX-ACCOUNTING-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-TAX-REASONING-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-AUDIT-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "뉴스·공식기관",
+      "ok": true,
+      "source": "CN-TAX-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-ACCOUNTING-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-LLM-AGENTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "xaikorea/taxia"
+    },
+    {
+      "count": 4,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "count": 4,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "count": 78,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-FINANCIAL-QA-BENCHMARK"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "논문",
+      "ok": true,
+      "source": "ARXIV-INVOICE-DOCUMENT-AI"
+    },
+    {
+      "count": 5,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/agents-for-openbb"
+    },
+    {
+      "count": 3,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PolicyEngine/policyengine-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "patronus-ai/financebench"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "openfisca/openfisca-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "OpenBB-finance/OpenBB"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/books"
+    },
+    {
+      "count": 10,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "frappe/erpnext"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "PaddlePaddle/PaddleOCR"
+    },
+    {
+      "count": 31,
+      "detail": "",
+      "group": "GitHub 고정 추적",
+      "ok": true,
+      "source": "docling-project/docling"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-FINANCE-BENCHMARK-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-TAX-AI-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "taxia-core"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-ACCOUNTING-AI-DISCOVERY"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "policyengine-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openbb"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "docling"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "openfisca-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "PyPI",
+      "ok": true,
+      "source": "paddleocr"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "group": "GitHub 신규 발견",
+      "ok": true,
+      "source": "GITHUB-INVOICE-AGENT-DISCOVERY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 규정 API",
+      "ok": true,
+      "source": "US-FEDERAL-REGISTER-FINANCE-AI"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "OpenDART 개발가이드"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "group": "공식 페이지 변경",
+      "ok": true,
+      "source": "국가법령정보 OPEN API 가이드"
+    }
+  ],
+  "items": [
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "PyPI 공식 JSON API의 버전·파일·업로드 시각",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "pypi_release",
+      "priority": "P1",
+      "published_at": "2026-12-31T14:58:51Z",
+      "query_names": [
+        "policyengine-core"
+      ],
+      "score": 60,
+      "source": "PyPI JSON API",
+      "source_type": "package_primary",
+      "status": "공식 패키지 릴리스",
+      "summary": "최신 버전 3.64.1; Python 요구사항 >=3.11; 배포 파일 2개.",
+      "title": "PyPI policyengine-core 3.64.1 릴리스",
+      "track": "오픈소스 프로젝트",
+      "uid": "7c125f67b963c271b49ee031",
+      "url": "https://pypi.org/project/policyengine-core/"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "중간~높음",
+      "evidence": "Google News RSS에서 공식 출처 도메인을 확인. 세부 내용은 연결된 1차 원문 검토 필요.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-31T23:04:16Z",
+      "query_names": [
+        "PROFESSIONAL-FIRMS-AI"
+      ],
+      "score": 47,
+      "source": "EY",
+      "source_type": "vendor_primary",
+      "status": "기업 공식 발표 색인",
+      "summary": "How can Nordic tax functions prepare for AI? EY",
+      "title": "How can Nordic tax functions prepare for AI?",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "d11cee64be7851e846af8be7",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlM2TWpVWTdjTWpmS09MaFVURWxXTVNfYXVmeW9VeHpVUlhOOXZjbjJzendYY0t6RC1oNUZxaGVzakwxbk50MHFTX1JFMnAzVS1OWVc4WVIzbUVWenByUWN1eS1Hazhpb21WWkhOUDR0N2xVN2xMWm5hbXE3SE5jRDFvUTB5MWI2?oc=5"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2027-01-01T01:10:13Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2027-01-01T02:48:04Z; stars 42696; forks 13960; open issues 1648; archived False.",
+      "title": "frappe/erpnext 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "3ec587431f77aee6c6391a23",
+      "url": "https://github.com/frappe/erpnext"
+    },
+    {
+      "category": "세무 AI·조세기술",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세법 검색, 신고 검증, 결정론적 세액 계산, 전문가 승인 구조에 직접 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T14:38:52Z",
+      "query_names": [
+        "PolicyEngine/policyengine-core"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Update PolicyEngine Core",
+      "title": "PolicyEngine/policyengine-core 커밋 184cbd1ae2: Update PolicyEngine Core",
+      "track": "오픈소스 프로젝트",
+      "uid": "68bbc10d4f8b0937099b686c",
+      "url": "https://github.com/PolicyEngine/policyengine-core/commit/184cbd1ae29926a6a8950adc3eb8ae7106439aea"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:59:31Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: remove a serial no or batch from a draft reconciliation with a bundle (#73005)",
+      "title": "frappe/erpnext 커밋 16bec04091: test: remove a serial no or batch from a draft reconciliation with a bundle (#73005)",
+      "track": "오픈소스 프로젝트",
+      "uid": "eaadf5721819816c96f89c5a",
+      "url": "https://github.com/frappe/erpnext/commit/16bec04091cd627f027eb0bf8112d65c4974aed4"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:34:13Z",
+      "query_names": [
+        "frappe/books"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-10-02T10:56:40Z; stars 5017; forks 1187; open issues 142; archived True.",
+      "title": "frappe/books 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "bdf68955d95c4ca3e392bd34",
+      "url": "https://github.com/frappe/books"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:33:56Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): count the current stock when a draft reconciliation with a bundle is submitted (#72994)",
+      "title": "frappe/erpnext 커밋 3a3093aa70: fix(stock): count the current stock when a draft reconciliation with a bundle is submitted (#72994)",
+      "track": "오픈소스 프로젝트",
+      "uid": "273baa1dec0b113423386ee4",
+      "url": "https://github.com/frappe/erpnext/commit/3a3093aa703db995a79e81a11bf9a3f10334b2af"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:33:50Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(selling): hide proforma list and buttons without proforma permission (#72990)",
+      "title": "frappe/erpnext 커밋 25b552a574: fix(selling): hide proforma list and buttons without proforma permission (#72990)",
+      "track": "오픈소스 프로젝트",
+      "uid": "1f95734a38011304c9d268b3",
+      "url": "https://github.com/frappe/erpnext/commit/25b552a5743b6d541ef80e942efe683bf6ad9103"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:33:46Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): do not copy the quantity and source of a batch to its duplicate (#72928)",
+      "title": "frappe/erpnext 커밋 8b69027382: fix(stock): do not copy the quantity and source of a batch to its duplicate (#72928)",
+      "track": "오픈소스 프로젝트",
+      "uid": "dc6e930d6e784a7d0a796837",
+      "url": "https://github.com/frappe/erpnext/commit/8b690273829d0b66eab83158208916c415750006"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T11:56:12Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix: allow transfer and issue of an asset without a custodian (#71744)",
+      "title": "frappe/erpnext 커밋 35b7fa2b09: fix: allow transfer and issue of an asset without a custodian (#71744)",
+      "track": "오픈소스 프로젝트",
+      "uid": "1579f08e809484533c957526",
+      "url": "https://github.com/frappe/erpnext/commit/35b7fa2b096b3f99bf6196198f09319a71a1a5ce"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T11:24:49Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "test: fix flaky exchange rate tests on the last day of the year (#73192)",
+      "title": "frappe/erpnext 커밋 3cc931f868: test: fix flaky exchange rate tests on the last day of the year (#73192)",
+      "track": "오픈소스 프로젝트",
+      "uid": "e8b80c168ce11e42752c6a81",
+      "url": "https://github.com/frappe/erpnext/commit/3cc931f868507116cd9333341c983422cae22e62"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T11:24:44Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(accounts): delete item tax templates when importing a chart of accounts (#72926)",
+      "title": "frappe/erpnext 커밋 f40d86cb4c: fix(accounts): delete item tax templates when importing a chart of accounts (#72926)",
+      "track": "오픈소스 프로젝트",
+      "uid": "3e1a6817a929f69784bf7594",
+      "url": "https://github.com/frappe/erpnext/commit/f40d86cb4cfe478cb1b2c3d75387c46a79edb3ff"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T11:24:39Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(manufacturing): keep the Sales Order item sequence in Production Plan (#73011)",
+      "title": "frappe/erpnext 커밋 832e9eec6f: fix(manufacturing): keep the Sales Order item sequence in Production Plan (#73011)",
+      "track": "오픈소스 프로젝트",
+      "uid": "3367a5406066037e0b695e05",
+      "url": "https://github.com/frappe/erpnext/commit/832e9eec6fe04a6d309ea4ea33c7ead929a2f048"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T11:24:35Z",
+      "query_names": [
+        "frappe/erpnext"
+      ],
+      "score": 42,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(stock): check the current stock of counted batches when its total is zero (#72993)",
+      "title": "frappe/erpnext 커밋 4cea28d77b: fix(stock): check the current stock of counted batches when its total is zero (#72993)",
+      "track": "오픈소스 프로젝트",
+      "uid": "103d14e576902d36b92f0cac",
+      "url": "https://github.com/frappe/erpnext/commit/4cea28d77b70c294f7bf5877af13009895ad0242"
+    },
+    {
+      "category": "논문·벤치마크",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "완전정답률, 인용 정확도, 수치 계산, 시점 적용, 재현성 등 평가체계 고도화에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P2",
+      "published_at": "2026-12-31T10:24:25Z",
+      "query_names": [
+        "patronus-ai/financebench"
+      ],
+      "score": 41,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2024-12-03T17:29:02Z; stars 409; forks 9; open issues 13; archived False.",
+      "title": "patronus-ai/financebench 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "2b86f357e0d58b85481d19da",
+      "url": "https://github.com/patronus-ai/financebench"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P2",
+      "published_at": "2026-12-31T10:08:39Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 41,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge pull request #1562 from chang-pro/docs-portfolio-agent-arguments",
+      "title": "AI4Finance-Foundation/FinRL 커밋 66a12bd709: Merge pull request #1562 from chang-pro/docs-portfolio-agent-arguments",
+      "track": "오픈소스 프로젝트",
+      "uid": "9b9205da1198989bc1f12d16",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/66a12bd70914544f7f7050c5e2420a582ca3b786"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "중간",
+      "evidence": "GitHub 공개 Repository Search API. 동명이인, 포크, 유지보수 상태와 라이선스 확인 필요.",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_discovery",
+      "priority": "P2",
+      "published_at": "2027-01-01T00:03:54Z",
+      "query_names": [
+        "GITHUB-ACCOUNTING-AI-DISCOVERY"
+      ],
+      "score": 39,
+      "source": "GitHub Search API",
+      "source_type": "repository_discovery",
+      "status": "공개 저장소 발견·품질 확인 필요",
+      "summary": "Layer-2 double-entry engine. FQL, a small finance language for journals, accruals, and AI agents. Bring your own SQLite or Postgres. | stars 3; forks 0; language Rust; archived False.",
+      "title": "신규·변경 GitHub 저장소: danielgerlag/dbl-entry",
+      "track": "오픈소스 프로젝트",
+      "uid": "ce9c2dea036af736dd279689",
+      "url": "https://github.com/danielgerlag/dbl-entry"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "대한민국",
+      "kind": "news",
+      "priority": "P2",
+      "published_at": "2026-12-31T12:15:23Z",
+      "query_names": [
+        "KR-AUDIT-AI"
+      ],
+      "score": 42,
+      "source": "유스연합",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "세무 회계 현장 AI - 판결문 익명처리 2시간이 1분, 내부통제 평가 99% 줄었다 유스연합",
+      "title": "세무 회계 현장 AI - 판결문 익명처리 2시간이 1분, 내부통제 평가 99% 줄었다",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "29ad513c7ba7868c8da6b6df",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DcFFMRGNjMXZHWmxTYWlKU0xIRmJpeVRud3M1cVJ6Rm5XVl9nRTdES2NDMTVJRFVLSG5RQ0dNZlI5UGphbDJvUnZ5LXNrZUZrY0Zr?oc=5"
+    },
+    {
+      "category": "재무분석·FP&A·CFO",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "재무 분석, 예산·현금흐름·예측, 경영 의사결정 품질과 검증 구조에 영향을 준다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2027-01-01T03:00:15Z",
+      "query_names": [
+        "OpenBB-finance/OpenBB"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-11-29T20:31:11Z; stars 77292; forks 8129; open issues 158; archived False.",
+      "title": "OpenBB-finance/OpenBB 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "25cee8a35393a8afc29c2b47",
+      "url": "https://github.com/openbq-org/OpenBB"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2027-01-01T02:55:24Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-31T14:44:20Z; stars 72672; forks 5891; open issues 1643; archived False.",
+      "title": "docling-project/docling 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "7fd7f5bdbaf1e1a2160367a4",
+      "url": "https://github.com/docling-project/docling"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2027-01-01T02:44:59Z",
+      "query_names": [
+        "PaddlePaddle/PaddleOCR"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-03T07:14:18Z; stars 95253; forks 11876; open issues 367; archived False.",
+      "title": "PaddlePaddle/PaddleOCR 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "37dc048b5da37203b328f475",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2027-01-01T01:47:43Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRobot"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-31T12:04:08Z; stars 8672; forks 1476; open issues 68; archived False.",
+      "title": "AI4Finance-Foundation/FinRobot 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "9fbf9be315d5e73ddf0a1b40",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2027-01-01T00:09:15Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinGPT"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-31T11:02:30Z; stars 21892; forks 3097; open issues 47; archived False.",
+      "title": "AI4Finance-Foundation/FinGPT 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "d3ad65f04ece3513c47c8cbd",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-31T22:03:54Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-31T12:15:43Z; stars 17436; forks 3714; open issues 307; archived False.",
+      "title": "AI4Finance-Foundation/FinRL 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "520404fe12b1c84c4179ef8e",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_metadata",
+      "priority": "P3",
+      "published_at": "2026-12-31T19:43:16Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL-Trading"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 저장소 변경",
+      "summary": "최근 push 2026-12-31T12:15:04Z; stars 4063; forks 1168; open issues 52; archived False.",
+      "title": "AI4Finance-Foundation/FinRL-Trading 저장소 메타데이터 변경",
+      "track": "오픈소스 프로젝트",
+      "uid": "a05786723045bddc8e56b99f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T14:44:17Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "ci: raise the line limit per file to 2000 (#6476)",
+      "title": "docling-project/docling 커밋 543dd3db79: ci: raise the line limit per file to 2000 (#6476)",
+      "track": "오픈소스 프로젝트",
+      "uid": "7b5014321a4e0de228fcd9aa",
+      "url": "https://github.com/docling-project/docling/commit/543dd3db7955d24830fad382de9ccba7e4dfa36c"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T14:34:01Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(pdf): do not add a space after a line-final hyphen in Indic text (#6258)",
+      "title": "docling-project/docling 커밋 379a842ed6: fix(pdf): do not add a space after a line-final hyphen in Indic text (#6258)",
+      "track": "오픈소스 프로젝트",
+      "uid": "5fc7c7482fcbd8bcc42b5772",
+      "url": "https://github.com/docling-project/docling/commit/379a842ed667610bb14c30afc4fae79765ced46e"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:06:54Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(uspto): keep table cells in their column after a row span (#6143)",
+      "title": "docling-project/docling 커밋 67b0af96d5: fix(uspto): keep table cells in their column after a row span (#6143)",
+      "track": "오픈소스 프로젝트",
+      "uid": "6e8a6d1cdbb590f62c7d341c",
+      "url": "https://github.com/docling-project/docling/commit/67b0af96d54f524b3c4b332b280305e446fba551"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:06:34Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(jats): retain group and literal authors in element citations (#6174)",
+      "title": "docling-project/docling 커밋 8eb6ae039d: fix(jats): retain group and literal authors in element citations (#6174)",
+      "track": "오픈소스 프로젝트",
+      "uid": "4f49c919bc1a7b7c19f4f5ba",
+      "url": "https://github.com/docling-project/docling/commit/8eb6ae039d24e7ae8e657e4fa612fa91135e9ba6"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:06:02Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(uspto): keep APS PAL and PA0 paragraphs outside the abstract (#6218)",
+      "title": "docling-project/docling 커밋 06df96eb17: fix(uspto): keep APS PAL and PA0 paragraphs outside the abstract (#6218)",
+      "track": "오픈소스 프로젝트",
+      "uid": "dd33de0819eae4b1ca46c864",
+      "url": "https://github.com/docling-project/docling/commit/06df96eb173ec69b44d4ce6b10ec641804cffbc7"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:05:38Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(jats): keep footnotes on tables published as images (#6405)",
+      "title": "docling-project/docling 커밋 b6e24ef6e8: fix(jats): keep footnotes on tables published as images (#6405)",
+      "track": "오픈소스 프로젝트",
+      "uid": "1b77a2c8c50411a19b7fc4b1",
+      "url": "https://github.com/docling-project/docling/commit/b6e24ef6e8fb75c0bda7d1354b786c8dbba47bb7"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:05:17Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(mediawiki): keep text after a block on the same line out of code blocks (#5777)",
+      "title": "docling-project/docling 커밋 ccc08c49a6: fix(mediawiki): keep text after a block on the same line out of code blocks (#5777)",
+      "track": "오픈소스 프로젝트",
+      "uid": "9f0456393389797606dbe842",
+      "url": "https://github.com/docling-project/docling/commit/ccc08c49a6445de07d6fefb2ad3921e9887106c3"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:04:53Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(mediawiki): keep a section that holds only pictures (#5779)",
+      "title": "docling-project/docling 커밋 b679a6ca98: fix(mediawiki): keep a section that holds only pictures (#5779)",
+      "track": "오픈소스 프로젝트",
+      "uid": "932bd0c88adb5028b002c4fa",
+      "url": "https://github.com/docling-project/docling/commit/b679a6ca9870cecda9aad96a0af2d7e036661377"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:04:17Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(mediawiki): show the text of a transliteration template with a scheme (#6095)",
+      "title": "docling-project/docling 커밋 de79343077: fix(mediawiki): show the text of a transliteration template with a scheme (#6095)",
+      "track": "오픈소스 프로젝트",
+      "uid": "7a662e38371d8b20b05e684e",
+      "url": "https://github.com/docling-project/docling/commit/de793430779eea70942f37d56fee70e396303c3f"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:03:13Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(uspto): preserve tables with indented or multiline opening tags (#6172)",
+      "title": "docling-project/docling 커밋 3900d2a8e6: fix(uspto): preserve tables with indented or multiline opening tags (#6172)",
+      "track": "오픈소스 프로젝트",
+      "uid": "b8a0b23246c6be4957694df7",
+      "url": "https://github.com/docling-project/docling/commit/3900d2a8e6bb0fd96b7f1177ab1bb33f36057058"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:02:41Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(xbrl): distinguish numeric facts from different reporting entities (#6176)",
+      "title": "docling-project/docling 커밋 b0cf2438c3: fix(xbrl): distinguish numeric facts from different reporting entities (#6176)",
+      "track": "오픈소스 프로젝트",
+      "uid": "0b5a1401e80066f6b8995ee9",
+      "url": "https://github.com/docling-project/docling/commit/b0cf2438c336c37e12f19f53a914a6c2223c751b"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:02:19Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "perf(xbrl): assemble HTML disclosures in a single pass (#6181)",
+      "title": "docling-project/docling 커밋 7b8e09ce2a: perf(xbrl): assemble HTML disclosures in a single pass (#6181)",
+      "track": "오픈소스 프로젝트",
+      "uid": "ea297f3fee03430f7cf26566",
+      "url": "https://github.com/docling-project/docling/commit/7b8e09ce2a60930d321143395160f6ea51eab2fc"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:01:29Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(mediawiki): keep the ranges and mixed units of convert templates (#6229)",
+      "title": "docling-project/docling 커밋 e374b964d3: fix(mediawiki): keep the ranges and mixed units of convert templates (#6229)",
+      "track": "오픈소스 프로젝트",
+      "uid": "5cf6b22a609f5ba7de3ecc26",
+      "url": "https://github.com/docling-project/docling/commit/e374b964d3f37b5b7fbb7ffdbadc2730f3bc7db5"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T13:00:16Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(datamodel): detect UTF-16 XML with a byte-order mark (#6406)",
+      "title": "docling-project/docling 커밋 0f14f22ccd: fix(datamodel): detect UTF-16 XML with a byte-order mark (#6406)",
+      "track": "오픈소스 프로젝트",
+      "uid": "bfcbb44c84b36972a3e302e1",
+      "url": "https://github.com/docling-project/docling/commit/0f14f22ccdb6d79ed3dd4118406bc5274787cd82"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T12:59:58Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(xbrl): preserve explicit timestamps in numeric fact periods (#6424)",
+      "title": "docling-project/docling 커밋 5997aa4102: fix(xbrl): preserve explicit timestamps in numeric fact periods (#6424)",
+      "track": "오픈소스 프로젝트",
+      "uid": "3a67312de47548bbb1dd62b9",
+      "url": "https://github.com/docling-project/docling/commit/5997aa4102662c668085e5c53b26aaea90b6dfb9"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T12:37:59Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): keep the words on each side of a \\\\ line break apart (#5598)",
+      "title": "docling-project/docling 커밋 f553e42667: fix(latex): keep the words on each side of a \\\\ line break apart (#5598)",
+      "track": "오픈소스 프로젝트",
+      "uid": "87022fef0333fa2ddebf9a20",
+      "url": "https://github.com/docling-project/docling/commit/f553e42667cef756b68f532904308d99b5fdce76"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T12:30:11Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(markdown-math): handle escaped backslashes around math delimiters (#6374)",
+      "title": "docling-project/docling 커밋 a0eb326dd9: fix(markdown-math): handle escaped backslashes around math delimiters (#6374)",
+      "track": "오픈소스 프로젝트",
+      "uid": "16b6df55dce33d3768502061",
+      "url": "https://github.com/docling-project/docling/commit/a0eb326dd9c65c8a2b6cf5c0bb97837b837f1edb"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T09:45:02Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinGPT"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Say \"stock\" instead of \"cryptocurrency\" in Forecaster stock training prompts",
+      "title": "AI4Finance-Foundation/FinGPT 커밋 47f5b9745e: Say \"stock\" instead of \"cryptocurrency\" in Forecaster stock training prompts",
+      "track": "오픈소스 프로젝트",
+      "uid": "b13d4979c9d9419c168d6c43",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT/commit/47f5b9745e252ec3af0f8fedf5fa111706d61e0d"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:38:05Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Forward if_vix and return backtest results in trade",
+      "title": "AI4Finance-Foundation/FinRL 커밋 19ca0fac91: Forward if_vix and return backtest results in trade",
+      "track": "오픈소스 프로젝트",
+      "uid": "ef25b7259764b0d63d1fccb2",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/19ca0fac91d3033d6f3959d6e2a0f38a235f52e8"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:38:02Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Align FeatureEngineer.add_vix merge key for datetime and intraday dates",
+      "title": "AI4Finance-Foundation/FinRL 커밋 a7ac295446: Align FeatureEngineer.add_vix merge key for datetime and intraday dates",
+      "track": "오픈소스 프로젝트",
+      "uid": "95efb1e783d02292adfe40ed",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/a7ac295446b6c6a83a7f6cec48d2f4a7dbdfba99"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:58Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Migrate inline StockTradingEnv to Gymnasium in fundamental_stock_trading",
+      "title": "AI4Finance-Foundation/FinRL 커밋 a39b1936f1: Migrate inline StockTradingEnv to Gymnasium in fundamental_stock_trading",
+      "track": "오픈소스 프로젝트",
+      "uid": "db0a79f069c4812a90de605f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/a39b1936f1fc3d84f19e00b472a746d40bb8211d"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:55Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Include current quarter in fundamental_stock_trading TTM ratios",
+      "title": "AI4Finance-Foundation/FinRL 커밋 6902c1cc76: Include current quarter in fundamental_stock_trading TTM ratios",
+      "track": "오픈소스 프로젝트",
+      "uid": "49fa738750413703124521ad",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/6902c1cc7600adc94bdc011bb55b521f1bb39d7a"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:52Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Upcast scaled feature columns in GroupByScaler.transform",
+      "title": "AI4Finance-Foundation/FinRL 커밋 ab36d5296b: Upcast scaled feature columns in GroupByScaler.transform",
+      "track": "오픈소스 프로젝트",
+      "uid": "a5a3f40282f81fe2b19d0343",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/ab36d5296b4cc311081973ccca47e1a641e10f30"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:49Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Preserve zero numeric values in FXMacroDataMacroDownloader._rows_to_frame",
+      "title": "AI4Finance-Foundation/FinRL 커밋 66e1a74800: Preserve zero numeric values in FXMacroDataMacroDownloader._rows_to_frame",
+      "track": "오픈소스 프로젝트",
+      "uid": "fe034747eb06ee6109e392a5",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/66e1a748004684370b6f9fd1e46283eeee00d5e5"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:45Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Use sorted pivot index dates in processor turbulence calculation",
+      "title": "AI4Finance-Foundation/FinRL 커밋 a657be8785: Use sorted pivot index dates in processor turbulence calculation",
+      "track": "오픈소스 프로젝트",
+      "uid": "b6e8ae7572c729d9efdd808a",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/a657be8785c6c1d4a672da9392f4ae6bb5ded38a"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:42Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix WrdsProcessor.download_data fetch call and empty-day handling",
+      "title": "AI4Finance-Foundation/FinRL 커밋 97b02a649c: Fix WrdsProcessor.download_data fetch call and empty-day handling",
+      "track": "오픈소스 프로젝트",
+      "uid": "386b5aff1e525676f0f0cd0d",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/97b02a649ca777858644ecc533cb8c8313ab5c86"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:39Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fill missing WRDS bars within each ticker without index wraparound",
+      "title": "AI4Finance-Foundation/FinRL 커밋 5f1b75d8e8: Fill missing WRDS bars within each ticker without index wraparound",
+      "track": "오픈소스 프로젝트",
+      "uid": "09acccec1908adf8c6943abd",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/5f1b75d8e86288ce5135576d252d9e037177741b"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:35Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Match per-day fetch limits for Binance intraday intervals in CCXTEngineer",
+      "title": "AI4Finance-Foundation/FinRL 커밋 16cc07ff47: Match per-day fetch limits for Binance intraday intervals in CCXTEngineer",
+      "track": "오픈소스 프로젝트",
+      "uid": "95c57150f0f7133da5a026f5",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/16cc07ff47013862a0f35b355bcb3b886da7cc66"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:32Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Align multi-pair OHLCV responses by timestamp in CCXTEngineer.data_fetch",
+      "title": "AI4Finance-Foundation/FinRL 커밋 9a4d2c8627: Align multi-pair OHLCV responses by timestamp in CCXTEngineer.data_fetch",
+      "track": "오픈소스 프로젝트",
+      "uid": "5631662b48299aca21acb514",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/9a4d2c862744424b220b71c3af20a9e5803c6f55"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:29Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Respect Gymnasium info presence masks in FastTD3 _unbatch_infos",
+      "title": "AI4Finance-Foundation/FinRL 커밋 94f4d4cb9a: Respect Gymnasium info presence masks in FastTD3 _unbatch_infos",
+      "track": "오픈소스 프로젝트",
+      "uid": "164a2b6e907a45a7f7b22af0",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/94f4d4cb9ae91ace155da134cb9d524180ab8e33"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:25Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Unwrap torch.compile modules when saving FastTD3 checkpoints",
+      "title": "AI4Finance-Foundation/FinRL 커밋 cd71fc7bb2: Unwrap torch.compile modules when saving FastTD3 checkpoints",
+      "track": "오픈소스 프로젝트",
+      "uid": "0da798eaa53e5ae222cdee2b",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/cd71fc7bb267e5fcc0e1f2b4018d5a920bd6031f"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:22Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Avoid mutating caller dataframe in PortfolioOptimizationEnv when order_df=False",
+      "title": "AI4Finance-Foundation/FinRL 커밋 e2b76dbf27: Avoid mutating caller dataframe in PortfolioOptimizationEnv when order_df=False",
+      "track": "오픈소스 프로젝트",
+      "uid": "f37a39ce077d7528940d77ba",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/e2b76dbf2740fcfbdb2013aa788d9c1ed4bb397c"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:18Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Signal terminal on final portfolio transition and fix episode_length",
+      "title": "AI4Finance-Foundation/FinRL 커밋 40fc1bdb3a: Signal terminal on final portfolio transition and fix episode_length",
+      "track": "오픈소스 프로젝트",
+      "uid": "6facf0f4b095fff9b9f1ee75",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/40fc1bdb3a362d85906586729018468e5f4eb374"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:15Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Compute price variation ratios for valuation_feature outside features",
+      "title": "AI4Finance-Foundation/FinRL 커밋 73337e1af1: Compute price variation ratios for valuation_feature outside features",
+      "track": "오픈소스 프로젝트",
+      "uid": "786de81ef7d7ab7517af2f77",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/73337e1af1eb57bb6e394ef7593628c9ddea332a"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:12Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Compare against previous_best_value before updating it in LoggingCallback",
+      "title": "AI4Finance-Foundation/FinRL 커밋 4b72c9104f: Compare against previous_best_value before updating it in LoggingCallback",
+      "track": "오픈소스 프로젝트",
+      "uid": "86626dfd7c3f8db6dc0f0450",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/4b72c9104f704c0283684b344ebab90934d7bf31"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:09Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Allow ActionNoise objects and None in get_model action_noise",
+      "title": "AI4Finance-Foundation/FinRL 커밋 4067959094: Allow ActionNoise objects and None in get_model action_noise",
+      "track": "오픈소스 프로젝트",
+      "uid": "3dc3c7abb3bc18c7d9c2135f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/40679590944aabc40d6e30afb9f1c7924f885039"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:37:05Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix DRLEnsembleAgent.run_ensemble_strategy model lookup and selection",
+      "title": "AI4Finance-Foundation/FinRL 커밋 aeeab44f5e: Fix DRLEnsembleAgent.run_ensemble_strategy model lookup and selection",
+      "track": "오픈소스 프로젝트",
+      "uid": "b9eef77e7bf939aee87a9e9f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/aeeab44f5eeb322f838f096bdc15b62c36af8750"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Fix indexing and return scaling in BitcoinEnv.draw_cumulative_return",
+      "title": "AI4Finance-Foundation/FinRL 커밋 11353514e3: Fix indexing and return scaling in BitcoinEnv.draw_cumulative_return",
+      "track": "오픈소스 프로젝트",
+      "uid": "2f152c85f230e7d3083644c6",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/11353514e37d92d40894363a10cf4719bf13486d"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Unpack load_data tuple when initializing StockEnvNAS100 from cwd",
+      "title": "AI4Finance-Foundation/FinRL 커밋 1dfcd1a8d7: Unpack load_data tuple when initializing StockEnvNAS100 from cwd",
+      "track": "오픈소스 프로젝트",
+      "uid": "232c21329628e37ca173ad37",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/1dfcd1a8d7d80c20b7d3338fa4083023fa146f7e"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Use self.np_random in numpy StockTradingEnv.reset",
+      "title": "AI4Finance-Foundation/FinRL 커밋 4fed80dfcb: Use self.np_random in numpy StockTradingEnv.reset",
+      "track": "오픈소스 프로젝트",
+      "uid": "b8710831f5ce9bb6c56c4624",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/4fed80dfcbee07a3ca28a1883a6942d1a5096cf3"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Clamp buy_num_shares to non-negative in numpy StockTradingEnv.step",
+      "title": "AI4Finance-Foundation/FinRL 커밋 6b88c3df64: Clamp buy_num_shares to non-negative in numpy StockTradingEnv.step",
+      "track": "오픈소스 프로젝트",
+      "uid": "c25836fb38d3519a84e7a84f",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/6b88c3df647991a4c162d13768dc272ad460ba14"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Skip BitcoinEnv sell orders when price is zero",
+      "title": "AI4Finance-Foundation/FinRL 커밋 d5e8b08664: Skip BitcoinEnv sell orders when price is zero",
+      "track": "오픈소스 프로젝트",
+      "uid": "7106d95d00a964cfc17b1d1b",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/d5e8b08664f233582bb8c246259e42d5257445a9"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Clear state_memory on StockTradingEnv.reset",
+      "title": "AI4Finance-Foundation/FinRL 커밋 d70f2c7dfb: Clear state_memory on StockTradingEnv.reset",
+      "track": "오픈소스 프로젝트",
+      "uid": "16b0505c26c1e6be5c5ded77",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/d70f2c7dfb61e412f470e5d11e9e77246d999b4e"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Include buy transaction costs in StockEnvNAS100 buy sizing",
+      "title": "AI4Finance-Foundation/FinRL 커밋 e1e74545cc: Include buy transaction costs in StockEnvNAS100 buy sizing",
+      "track": "오픈소스 프로젝트",
+      "uid": "7a581f78161fb53d9aadb72c",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/e1e74545ccc0fac112540dbb6624f40633cdfbfe"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:22:50Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Read initial-day turbulence when turbulence_threshold is set",
+      "title": "AI4Finance-Foundation/FinRL 커밋 f71090dce2: Read initial-day turbulence when turbulence_threshold is set",
+      "track": "오픈소스 프로젝트",
+      "uid": "26868aeeef2d437d498d111d",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/f71090dce25bf59f8b62338ff12ab20d4564d007"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:17:37Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Preserve sell transaction costs on patient cash shortages",
+      "title": "AI4Finance-Foundation/FinRL 커밋 7dff0e5fda: Preserve sell transaction costs on patient cash shortages",
+      "track": "오픈소스 프로젝트",
+      "uid": "0814331553eb08bf21779b89",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/7dff0e5fda3abfdb96a53d740990d474609753b8"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:17:37Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Create results directory before saving StockPortfolioEnv terminal plots",
+      "title": "AI4Finance-Foundation/FinRL 커밋 c1d8a0fc4a: Create results directory before saving StockPortfolioEnv terminal plots",
+      "track": "오픈소스 프로젝트",
+      "uid": "7670266840b0ba8ff4e8cebc",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/c1d8a0fc4a0235bb103992b2068d35f5005f5e82"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T08:17:37Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRL"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Score stop-loss sell profit adjustments on sold shares instead of remaining holdings",
+      "title": "AI4Finance-Foundation/FinRL 커밋 eb1550826a: Score stop-loss sell profit adjustments on sold shares instead of remaining holdings",
+      "track": "오픈소스 프로젝트",
+      "uid": "fd76576077ea064a87423244",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/commit/eb1550826a430c13c3068e0437ce7cc01d24a073"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:55:04Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(docx): keep Cyrillic and accented letters in equations (#6268)",
+      "title": "docling-project/docling 커밋 6f37cd9caf: fix(docx): keep Cyrillic and accented letters in equations (#6268)",
+      "track": "오픈소스 프로젝트",
+      "uid": "63b1f25eec6893522ffcb5fe",
+      "url": "https://github.com/docling-project/docling/commit/6f37cd9caf3a74695be9e5e8a4a85f0082fcce75"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:54:44Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): convert check marks and other pifont symbols (#6377)",
+      "title": "docling-project/docling 커밋 c500ccf338: fix(latex): convert check marks and other pifont symbols (#6377)",
+      "track": "오픈소스 프로젝트",
+      "uid": "398f926582de14a8d082ebb5",
+      "url": "https://github.com/docling-project/docling/commit/c500ccf338cd183f0e89b1b8df072b8cae301f90"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:53:47Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): handle addlinespace optional argument (#6466)",
+      "title": "docling-project/docling 커밋 2e36cb50d6: fix(latex): handle addlinespace optional argument (#6466)",
+      "track": "오픈소스 프로젝트",
+      "uid": "bfd1acc59d0086771c69f78f",
+      "url": "https://github.com/docling-project/docling/commit/2e36cb50d6beb07d3ed7f0ee235fd4badcf1179d"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:53:25Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): keep the content after a listing with a lone $ or brace (#6338)",
+      "title": "docling-project/docling 커밋 20ecf96805: fix(latex): keep the content after a listing with a lone $ or brace (#6338)",
+      "track": "오픈소스 프로젝트",
+      "uid": "9722cbc3007c66996c45e383",
+      "url": "https://github.com/docling-project/docling/commit/20ecf96805f5204cfed8e6dda593133138fa5d03"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:52:52Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): do not read the argument of phantom macros (#6379)",
+      "title": "docling-project/docling 커밋 9e84466e16: fix(latex): do not read the argument of phantom macros (#6379)",
+      "track": "오픈소스 프로젝트",
+      "uid": "18c85c4e91efbe93dd12a20f",
+      "url": "https://github.com/docling-project/docling/commit/9e84466e1667bd7323663bcbcbb70f9dbae62781"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:52:31Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): read the argument of a renamed macro (#6170)",
+      "title": "docling-project/docling 커밋 d478bb0dc5: fix(latex): read the argument of a renamed macro (#6170)",
+      "track": "오픈소스 프로젝트",
+      "uid": "d56299ea943f38bd096a0f71",
+      "url": "https://github.com/docling-project/docling/commit/d478bb0dc515b8e2f360b25802b40b9c4d1dad2c"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:52:10Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): drop the backslash of escaped characters in \\href URLs (#6236)",
+      "title": "docling-project/docling 커밋 0cdfe53c03: fix(latex): drop the backslash of escaped characters in \\href URLs (#6236)",
+      "track": "오픈소스 프로젝트",
+      "uid": "beef8842ae0615dffaafcc46",
+      "url": "https://github.com/docling-project/docling/commit/0cdfe53c03af1fb996a9211d1168dc22976116d7"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:51:47Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): keep xalignat and xxalignat equations as formulas (#6144)",
+      "title": "docling-project/docling 커밋 f45a44d43b: fix(latex): keep xalignat and xxalignat equations as formulas (#6144)",
+      "track": "오픈소스 프로젝트",
+      "uid": "9b2cb3f8ff338d0fe037a9c0",
+      "url": "https://github.com/docling-project/docling/commit/f45a44d43bb99bbae37d534357c92588d183eab7"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:51:00Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): leave out text hidden by \\iffalse (#6097)",
+      "title": "docling-project/docling 커밋 68e831fbbb: fix(latex): leave out text hidden by \\iffalse (#6097)",
+      "track": "오픈소스 프로젝트",
+      "uid": "5ea2b2a5dbe4525f051a9600",
+      "url": "https://github.com/docling-project/docling/commit/68e831fbbbc17ae9487bc6ebd164b0f5c47b917f"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:49:22Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(latex): apply \\addtocounter and \\stepcounter to enumerate numbers (#6123)",
+      "title": "docling-project/docling 커밋 9f328ba9ec: fix(latex): apply \\addtocounter and \\stepcounter to enumerate numbers (#6123)",
+      "track": "오픈소스 프로젝트",
+      "uid": "44afc2f7f34a63b6620dd080",
+      "url": "https://github.com/docling-project/docling/commit/9f328ba9ecc2eff089f903dbeca5afeb89fcdde1"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:28:20Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(html): keep reading order when splitting a paragraph with nested blocks (#5813)",
+      "title": "docling-project/docling 커밋 25fe923b90: fix(html): keep reading order when splitting a paragraph with nested blocks (#5813)",
+      "track": "오픈소스 프로젝트",
+      "uid": "589e6763f57850306f8b8a0f",
+      "url": "https://github.com/docling-project/docling/commit/25fe923b904398e12c1d7f50814c24fde4244c30"
+    },
+    {
+      "category": "문서 AI·OCR·XBRL",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "세금계산서·영수증·공시 문서의 OCR, 표·주석·좌표 추출과 데이터 계보 품질에 중요하다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-31T07:27:00Z",
+      "query_names": [
+        "docling-project/docling"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "fix(xlsx): round clock times to the nearest second (#6409)",
+      "title": "docling-project/docling 커밋 9a2aa11454: fix(xlsx): round clock times to the nearest second (#6409)",
+      "track": "오픈소스 프로젝트",
+      "uid": "a5b53f42ed584d2c31364009",
+      "url": "https://github.com/docling-project/docling/commit/9a2aa11454002007ed4bbdcbe04b25f465238dde"
+    },
+    {
+      "category": "오픈소스·도구",
+      "confidence": "높음",
+      "evidence": "GitHub 공식 REST API의 저장소·릴리스·커밋·이슈 메타데이터",
+      "impact": "라이선스, 유지보수, 재현성, 보안, 데이터 반출과 국내 현지화 비용을 기준으로 평가해야 한다.",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_commit",
+      "priority": "P3",
+      "published_at": "2026-12-30T19:10:56Z",
+      "query_names": [
+        "AI4Finance-Foundation/FinRobot"
+      ],
+      "score": 34,
+      "source": "GitHub REST API",
+      "source_type": "repository_primary",
+      "status": "공식 코드 변경",
+      "summary": "Merge upstream master into good first issues",
+      "title": "AI4Finance-Foundation/FinRobot 커밋 84679eb4d4: Merge upstream master into good first issues",
+      "track": "오픈소스 프로젝트",
+      "uid": "67d25ebf5bd3f403a7b0b18c",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot/commit/84679eb4d45af7a28cee4b7c45f10a7344e5e99f"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-31T12:32:01Z",
+      "query_names": [
+        "GLOBAL-AUDIT-AI"
+      ],
+      "score": 34,
+      "source": "Todayville",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "We’re In For Some Shocking Revelations in 2027: The ‘Great AI Audit’ Upending Science Todayville",
+      "title": "We’re In For Some Shocking Revelations in 2027: The ‘Great AI Audit’ Upending Science",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "b797e6f0a38965672f1b2618",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUJRWnBON25HSjUyelJvX2xlWlJvODdsSFRGekU0ZXpCY0JWYnF2ZENkUDN4YUUyMEFyS2JEamNNcDh4UUtzeE85bmU1UEo4NWVIYUUyY1FQTjIxT1Eta21wNmoxaTFETTZYZ2ZQSDdCRUNrVkg2T1I3T0QzR0VZbm1iMUg2aFVnaUpyVGpwS0RpdFBOMHR5MDVob3RMbU9OLUZJSzRkWnhtVGpNbGc?oc=5"
+    },
+    {
+      "category": "회계 자동화·결산",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "거래 분류, 전표·원장 검증, 계정 조정과 월말결산 자동화 수준을 판단하는 핵심 신호다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-31T15:44:00Z",
+      "query_names": [
+        "ACCOUNTING-VENDOR-WATCH"
+      ],
+      "score": 33,
+      "source": "Fortune",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "What to know about QuickBooks Sales Tax AI Fortune",
+      "title": "What to know about QuickBooks Sales Tax AI",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "340272a7447f2b54b770bd32",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52SWpVbFUzSFFmS2p1NEdQbnNOUVJlbUlnNm91a244dDktTWJDUUkxRFlxc19acHJINEVwdlUzbFR3NW92QURjZ29qUGc2V0tleGFnQktiT24tZ3ZRQW05dmtn?oc=5"
+    },
+    {
+      "category": "감사·내부통제·부정탐지",
+      "confidence": "낮음~중간",
+      "evidence": "Google News RSS가 제공한 제목·요약·발표 출처. 원문 발표일, 기능 범위, 수치와 시행일을 재확인해야 함.",
+      "impact": "감사 증적, 내부통제, 이상거래 탐지, 에이전트 권한과 책임 추적 설계에 중요하다.",
+      "jurisdiction": "글로벌",
+      "kind": "news",
+      "priority": "P3",
+      "published_at": "2026-12-31T15:09:09Z",
+      "query_names": [
+        "PROFESSIONAL-FIRMS-AI"
+      ],
+      "score": 33,
+      "source": "Yahoo Finance",
+      "source_type": "secondary_index",
+      "status": "뉴스/RSS 색인·원문 확인 필요",
+      "summary": "Did EY AI Rollout Just Shift ServiceNow (NOW) Stock Narrative? Yahoo Finance",
+      "title": "Did EY AI Rollout Just Shift ServiceNow (NOW) Stock Narrative?",
+      "track": "상용 서비스·기업 업데이트",
+      "uid": "b24cb7f2aa71b7670340c863",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUjVQZ2FTZXpmNjVSTjJ1UmhFZXMyREFZT1FWLXFOeFFBaktpcndsZzB5STNpMGtyZTNPX1pvVlN6eVBGX1RNdmdrSURiRjVEMElhdElVa0lIMUs3M2hCeEliZ2ZaLW1sa1l0bldnajFfMU1JcFhZSmIyODBNOFdBRzZpSGR4ZVJqa3NFTnlfaXU?oc=5"
+    }
+  ],
+  "monitor_id": "finance-tax-accounting-ai",
+  "schema_version": 2
+}
