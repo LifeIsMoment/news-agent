@@ -1,0 +1,976 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:29:09Z",
+  "health": [
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-1"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-2"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-3"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-4"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-5"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-6"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-7"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-8"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-9"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Brand-News-10"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-1"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-2"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-3"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-4"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-5"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-6"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "Market-News-7"
+    },
+    {
+      "count": 15,
+      "detail": "",
+      "ok": true,
+      "source": "KR-NTS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "KR-MOEF"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "KR-PIPC"
+    },
+    {
+      "count": 3,
+      "detail": "",
+      "ok": true,
+      "source": "KR-LAW-ASSEMBLY"
+    },
+    {
+      "count": 19,
+      "detail": "",
+      "ok": true,
+      "source": "KR-COURTS"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "ok": true,
+      "source": "KR-FTC"
+    },
+    {
+      "count": 11,
+      "detail": "",
+      "ok": true,
+      "source": "KR-FSC-FSS"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "KR-COPYRIGHT"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "ok": true,
+      "source": "KR-LABOR"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "KR-SECURITY"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "EU-AI-ACT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "EU-DATA"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "EU-COMPETITION"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "EU-TAX"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "EU-COURT"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "US-FEDERAL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "US-FTC-DOJ"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "ok": true,
+      "source": "US-TAX"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "US-IP-SEC"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "ok": true,
+      "source": "UK-GOV"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "ok": true,
+      "source": "UK-ICO-CMA"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "JP-PPC"
+    },
+    {
+      "count": 2,
+      "detail": "",
+      "ok": true,
+      "source": "JP-METI-DIGITAL"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "CN-CAC"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "CN-SAMR-TAX"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "INT-OECD"
+    },
+    {
+      "count": 1,
+      "detail": "",
+      "ok": true,
+      "source": "INT-WIPO"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "GitHub-Repo-xaikorea/taxia"
+    },
+    {
+      "count": 3,
+      "detail": "",
+      "ok": true,
+      "source": "GitHub-Global-Search"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "PyPI-taxia-core"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "HuggingFace-xaikorea0"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "WebSnapshot-xaikorea.github.io"
+    },
+    {
+      "count": 0,
+      "detail": "",
+      "ok": true,
+      "source": "US-Federal-Register-API"
+    }
+  ],
+  "items": [
+    {
+      "category": "TAXiA·CLOA",
+      "evidence": "GitHub 공개 검색 API. 동명이인·포크 여부 확인 필요.",
+      "importance": "긴급",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_activity",
+      "published_at": "2027-01-01T02:31:58Z",
+      "query_names": [
+        "github:issues"
+      ],
+      "relevance": "TAXiA·CLOA 관련 외부 저장소·이슈·통합 흔적을 탐지",
+      "score": 94,
+      "source": "GitHub Search API",
+      "status": "공개 GitHub 언급·자동 판독",
+      "summary": "# 2027-01-01 자동 모니터링 **실행:** 2027-01-01 11:31:25 KST **누적 항목:** 62개 **전체 보고서:** [reports/2027/01/2027-01-01.md](https://github.com/LifeIsMoment/news-agent/blob/main/reports/2027/01/2027-01-01.md) ## 우선 검토 - **긴급** · **제품 생태계/TAXiA·CLOA** · [GitHub LifeIsMoment/news-agent #982: [AI 세무·법률/TAXiA·CLOA] 2026-12-31 자동 모니터링](https://github.com/LifeIsMoment/news-agent/issues/982) - TAXiA·CLOA 관련 외부 저장소·이슈·통합 흔적을 탐지 - 상태: 공개 GitHub 언급·자동 판독 · 출처: GitHub Search API - **높음** · **제품 생태계/TAXiA·CLOA** · [GitHub LifeIsMoment/news-agent #984: [프로젝트 적용] 2026-12-31 모니터링 브리프](https://github.com/LifeIsMoment/news-agent/issues/984) - TAXiA·CLOA 관련 외부 저장소·이슈·통합 흔적을 탐지 - 상태: 공개 GitHub 언급·자동 판독 · 출처: GitHub Search…",
+      "title": "GitHub LifeIsMoment/news-agent #988: [AI 세무·법률/TAXiA·CLOA] 2027-01-01 자동 모니터링",
+      "uid": "b5a6081c388416c2f8ddca34",
+      "url": "https://github.com/LifeIsMoment/news-agent/issues/988"
+    },
+    {
+      "category": "TAXiA·CLOA",
+      "evidence": "GitHub 공개 검색 API. 동명이인·포크 여부 확인 필요.",
+      "importance": "높음",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_activity",
+      "published_at": "2027-01-01T03:44:44Z",
+      "query_names": [
+        "github:issues"
+      ],
+      "relevance": "TAXiA·CLOA 관련 외부 저장소·이슈·통합 흔적을 탐지",
+      "score": 70,
+      "source": "GitHub Search API",
+      "status": "공개 GitHub 언급·자동 판독",
+      "summary": "# 2027-01-01 프로젝트 적용 브리프 **품질:** 38/100 **원시 수집:** 151개 **적용 후보:** 2개 **전체 브리프:** [applications/2027/01/2027-01-01.md](https://github.com/LifeIsMoment/news-agent/blob/main/applications/2027/01/2027-01-01.md) ## 실행 우선순위 - [ ] **기술 검증 후보** · [PyPI policyengine-core 3.64.1 릴리스](https://pypi.org/project/policyengine-core/) - 적용성 68 / 신뢰도 78 - 구성요소: SDK·API·배포, 평가·회귀·벤치마크, 세법 지식 수집·버전·인덱싱 - 파일: `src/taxia/`, `src/js/`, `pyproject.toml`, `package.json` - 변경: 격리된 PoC에서 결정론적 세액 계산·기간 버전 모델·정책 테스트 패턴을 비교 검증한다. 현재 TAXiA 구현과 정확도·인용·지연·비용·라이선스를 비교한 뒤, 명확한 우위가 입증된 최소 단위만 채택한다. - [ ] **기술 검증 후보** · [AI4Finance-Foundation/FinGPT 저장소 메타데이터 변경](https://github.com/AI4Finance-Foundation/FinGPT) - 적용성 62 / 신뢰도…",
+      "title": "GitHub LifeIsMoment/news-agent #990: [프로젝트 적용] 2027-01-01 모니터링 브리프",
+      "uid": "c8d696b44d782c75372bd261",
+      "url": "https://github.com/LifeIsMoment/news-agent/issues/990"
+    },
+    {
+      "category": "TAXiA·CLOA",
+      "evidence": "GitHub 공개 검색 API. 동명이인·포크 여부 확인 필요.",
+      "importance": "높음",
+      "jurisdiction": "제품 생태계",
+      "kind": "github_activity",
+      "published_at": "2027-01-01T03:44:48Z",
+      "query_names": [
+        "github:issues"
+      ],
+      "relevance": "TAXiA·CLOA 관련 외부 저장소·이슈·통합 흔적을 탐지",
+      "score": 58,
+      "source": "GitHub Search API",
+      "status": "공개 GitHub 언급·자동 판독",
+      "summary": "# 자동 개선 점검 — 2027-01-01 - 품질 점수: **38/100** - 노이즈 비율: **4.0%** - 소스 실패 비율: **1.7%** - 프로젝트 적용 항목: **2개** ## 자동 적용된 안전 설정 - 변경 없음 ## 코드·파이프라인 개선 후보 ### 1. 원시 수집 결과의 오탐·기타 분류 비율이 높음 - **범위:** collector-code - **중요도:** 높음 - **제안:** GitHub 전역 동명 결과, 모니터 자기참조, 규제 RSS의 카테고리 오분류를 수집 단계에서 억제한다. - **검증:** 고정 오탐 fixture가 0건이고 TAXiA/XAIKOREA 및 실제 규제 fixture는 유지되는지 테스트한다. ### 2. 초기 기준선 자산이 신규 변화로 누적됨 - **범위:** collector-code - **중요도:** 높음 - **제안:** 기준선 항목은 낮음으로 제한하고 오늘의 판단과 적용 후보에서 제외한다. - **검증:** 기준선 릴리스·페이지가 상위 목록에 나타나지 않는지 테스트한다. ### 3. 외부 참고 구현이 적용 목록을 과도하게 차지함 - **범위:** result-quality - **중요도:** 높음 - **제안:** 외부 프로젝트는 최대 2건의 기술 검증 후보로 제한하고 직접 변경·공식 규제를 우선한다. - **검증:** 즉시 적용 목록의 대부분이 대상 저장소 직접 변경 또는…",
+      "title": "GitHub LifeIsMoment/news-agent #991: [자동 개선] 2027-01-01 모니터링 품질 점검",
+      "uid": "507114bd84048dcec364be6f",
+      "url": "https://github.com/LifeIsMoment/news-agent/issues/991"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "보통",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T11:47:44Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 40,
+      "source": "국세청",
+      "status": "공식 공표·자동 판독",
+      "summary": "주류의 통신판매에 관한 명령위임 고시 국세청",
+      "title": "주류의 통신판매에 관한 명령위임 고시",
+      "uid": "3fe608ea5b2f48b6f7dd99fe",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLVAxZHBDLVI4XzBCU1VPdGxwMzc3VEpIRkk0dU5jQWpvYzN0b3h4eEFseURwMjJfSDk5bUwxWXZNU19ibDQzVHQ0dzU2NTR2YzJobVB2Z0NwdnU0Y0VOSnhfZW1Iek1MQlZWUDVoeTdIZjJ1WFZKME9tMkFhZXlGRWJuczNBVERyMWc?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "보통",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T01:23:25Z",
+      "query_names": [
+        "KR-LAW-ASSEMBLY"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 40,
+      "source": "국가법령정보센터",
+      "status": "공식 공표·자동 판독",
+      "summary": "법령안(일부개정_법률) 국가법령정보센터",
+      "title": "법령안(일부개정_법률)",
+      "uid": "2524a5d111ca7b96c57d6b2c",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93WjNhbktuN2U4b3hyc1lJQ3dEZERuMmZVbVlDTnE3UVZxLWxVVXNBSzRzaGtoY1I1VE1yMzZGOUlyMzlhc2NFNTFlalBQOS1ISWQzVWwtUUJjbURabFV0bE9KV09nUQ?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "보통",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T20:58:23Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 40,
+      "source": "국세청",
+      "status": "공식 공표·자동 판독",
+      "summary": "주류의 제조, 설비 및 표시 등에 관한 명령위임 고시 국세청",
+      "title": "주류의 제조, 설비 및 표시 등에 관한 명령위임 고시",
+      "uid": "4001e1a308f09ac5351eebde",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaWEyalRFb1RhOWFfSGRRQU1QeURNTmlKXy14NF9pVEQwc21QbzFlbmJDTzNGbXVBUVY1dmxIZHMxWGdkTkdEN19lOGF5T0JSWjZhcU9xV3p4NUtOcUlpUk94THY4emtOQWhuZmlCaktJYno1WWNoSDNFM1V1ZnBrRlFMUU9Fa2VqRlE?oc=5"
+    },
+    {
+      "category": "세무·조세",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "보통",
+      "jurisdiction": "미국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T17:37:57Z",
+      "query_names": [
+        "US-TAX"
+      ],
+      "relevance": "TAXiA의 세법 지식·답변·증빙 범위에 영향을 줄 수 있음",
+      "score": 35,
+      "source": "IRS (.gov)",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "IRS — Education credits: questions and answers IRS (.gov)",
+      "title": "IRS — Education credits: questions and answers",
+      "uid": "ee7df502efa03329d016f962",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0E0RjBKNHBUVjB6RHhZUV9JUDFIM3dUTG9hQ2NnejlzV2pRdVFGV3BFUHdMMzJaQVpPTTRTTm44dFg0NTdDMGhZdHVOeHJ2RkhVUmRnaEctS1NLZ0hFSnZNQXc1TnIzRW1lejRWeGs0cjZ5TllTV2dDQl9YcldwWXh6VkVYX2FOQWRfNS1n?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-02T00:32:18Z",
+      "query_names": [
+        "KR-FTC",
+        "KR-LABOR",
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "보도자료 공정거래위원회",
+      "title": "보도자료",
+      "uid": "888f69155f72894d2bcf4240",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUJsZFRLNVRJekVKQklkSklaRFotdlozMG5YNFkzTnpBSHJhanZ1ZUJOZWhQWkR6TzJCdTZjWGt3ejFzOGo1Q2pYR1hJYUJmbGdncmQtSF9pZGtWS3VRYWI3NG1ScTBjcW50S1JLbTBUTTBWSEw2T09DNzhzcURYSVZfeTJFVE1lUmc?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T23:30:34Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "주택마련저축 소득공제 국세청",
+      "title": "주택마련저축 소득공제",
+      "uid": "5951da03b5a54e8524262479",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96SlhjbzNZNUZrSWtKUGc3QnY0ME9jNjhTVU1CYWxTbXNFZjhGUGtsZGdpeXd5VjhFeXB4bWhRRVZtYmgwaHlFeFRzVEFCYnBfRHhKUW9Jd2V2ekFreWhpVm9fSGYwWnk5NUstd3N6NkNsR1BuUmZNQ0IydWFzaE0?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T21:44:32Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "대한민국 법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "보도자료/언론보도해명 대한민국 법원",
+      "title": "보도자료/언론보도해명",
+      "uid": "1adddda2ad7230f6f1133835",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkdyMG9NNTZOUVJnRkNud2FveDNsMGdyd0RBaXpONnk3WGZtOGU1TDFkZUpONDFDVldwSjMySndMd3ZSdWlXdVd6N3VkQU81aU5CZUw3dzMyRl9CLTQ0RWc0Tmk1RXNEemhiYlRZZUVpRFF5dWtveDlKVGNOM1JOc0pMclQzZm52WDJJX2ZRNFVIRGE3b1BkZjdiRFVZUldramprSVJCUlVYdw?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T18:16:11Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "근로소득 국세청",
+      "title": "근로소득",
+      "uid": "0f611a1b9c20d3d4a846d4df",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WRkQxOFZjdnhVbTlpV0lDcHpMeV9KVlg4Mzhaa3B5VFpfUkFkTVlQWVRPR3FoVERUU3Q2VnVqZmNOUEhsNnJta0lEM0tfaE9TVkdlQ18tTlNrbUp3aEZZZXZNYnV3eVpEY05DcjRaeTkxSmNEdmRwVlBjbw?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T16:07:08Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "종교인소득 신고 국세청",
+      "title": "종교인소득 신고",
+      "uid": "ba9279e04be1c21dea521cce",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tcmx6aG1QQ1VHeWVVam1oT0pVbk1tb1hqT016cmFnUzR2ekROMjdPN1pXQ2YtNmVZOGJabnZlckFPeUF3NGZvWkVocHdaQW5hMXJEazdfaHZIQkthbTdaV01taHVUQWV4am43LUNBZ2FEaWczYmFhUkc4NA?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T16:06:42Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "영리법인 신고 안내 국세청",
+      "title": "영리법인 신고 안내",
+      "uid": "8fad8cf4707315100622a820",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGZG5WVWx6aFUtdDdhbWFOVXhTN2N1V05rZEU1NTBpaUt5eGR3MHhEX3hrX2Y0RTN5a0hsZWZMTWh3bDgydnppUzBRN3pBSUhyOFpUam9UdVlBQWwzTlYtTUFWeVZuWVAzRjY4aTdkVmRyY2F1cWR3UFpHWQ?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T14:34:52Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "국세청 국세청",
+      "title": "국세청",
+      "uid": "0f95af64c5d51f650005a017",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QVHhwZWJwMGtvS19YRUdsd1EyVXpyeUlpSU40aXhuQ2kwZmxrNWU2UFFvTEdTVjlNaGRaS1QxYVRIM3FsVFQ3Y2M4TWxfZVl4Z2dkQzZpdlpIY2hpWHhBdUw0aXZTeWJqRkJjYjFuTmE?oc=5"
+    },
+    {
+      "category": "개인정보·데이터",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T14:33:59Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "CLOA/TAXiA의 데이터 수집·학습·로그·국외이전 통제에 영향을 줄 수 있음",
+      "score": 28,
+      "source": "대한민국 법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "개인정보파일 목록 검색 > 목록 대한민국 법원",
+      "title": "개인정보파일 목록 검색 > 목록",
+      "uid": "92d1b97fc5962eb8253c8684",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNm5FVWJLQmJPdVNkbDhrMHBsd1BTQ0x1aHdqbFg0VzI5RVp3Qmp6TTBvSVEtdEljLWRBNUFmZmxjdGhVX01vVU55cHRWUVpFbl9jempwVExmeDNGUk5WWmVjSzEzUW9sREFOT2pRSnVhLWhjMDE3cU50d2ROTlBxUmttTHlmM2d5WWQ3WWtGdDVvUWFkSDd2WkJrdWhYVUloVzVRdjBkNk4yTXg1MDJPRnQ5Z1BMNmJnUmU1VkpR?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T13:23:54Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "대한민국 법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "전자민원센터 양식모음 리스트 대한민국 법원",
+      "title": "전자민원센터 양식모음 리스트",
+      "uid": "47db7d01e9be8dd816a8375a",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oNDhscGFUMUxSbElNbl9GaXpDTmJzTlpMS21TcDVSbnBFOFhsSkMxWFFYQV95cHc5SU9NWjNCY01DRkZ3WHpYNW9MRnktd01uUUZPRHNKQkg0aUkteDM4Uzl3aTVoLXM4S2RmVnd5d0FGc2JGck44?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T12:58:03Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "항목별 설명 국세청",
+      "title": "항목별 설명",
+      "uid": "4b539b29655aecaa5d44c7a3",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nd25JMVJwQllWXzZMTEVndGp2SzI0RFZ4bTB1V1VTSUZGMFFxSlFFRFdId05zRVd1VUQ2cXdLWVh4Y1pRczgzQldmR2R4ekhFYXBWQUFEZ2NvTzFUemFQZzFOVURYekFQNzFvcXI3WV9QbzBXOTVQaVl4VQ?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T12:38:39Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "자진발급 영수증 등록방법은? 국세청",
+      "title": "자진발급 영수증 등록방법은?",
+      "uid": "c8fb938654562592cfb1392a",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xLU8zd3lwOWhHQm9tUENsOGk0d3BEdXlFelpFSldrMmlfdzhRT3Z5Tk5BbVdtMHZQV3ZHTGZFWVNxSERwa2NpVkRHbkVvRWRiaHB1YUZrQUd6MGxOcmd6U2F6dFpxdG5ydHBZTWVjanNDRzlJYko0?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T10:07:21Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "중소서민정책 금융위원회",
+      "title": "중소서민정책",
+      "uid": "405ab1d57823ecd3d0bab95f",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHFiNkVUNDZ3TTdTb3dzZHBuSGNaN2Jpb2tYV3RZQkVfSmw1UWpadGtDVHlxR0txbzBBZ1huclVfeDdJNWc5bGRRaDhhMW85YzNfQUZ3MGNOT0dsdU5zc18xdnhPU045d1N6TV9kcnpNSWRzTzdpbk5KUmhxaVhQLUVKMmc3cGpfUklpZkxLWnhWLV9PXzZOZV9EQTVHU3Vsanpz?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T09:38:29Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "국제협력 금융위원회",
+      "title": "국제협력",
+      "uid": "263cd19d348a9a1be300cf51",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEdfS3VNWjRMOE5FNnJlY0RneUQ5RURjME8zQ0lBLW1DZ3pwQTgwcGZIVGFFc2hTTVJRX1Etell4MmMwdWdBR0JUSkN5TWM2MUtHaVNndnB2eFNKcmxYUGljZG5ScUZ3RWtRR2ptdzVncGhRbnZFSHJxdndPUlpNMnhfZzBhTEZNLWVhRUE0Ul90UFhLS1RYWWZQd2ZtOTdrV0Jr?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T08:40:30Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "알림마당 금융위원회",
+      "title": "알림마당",
+      "uid": "49e5997e5ad0d9c133014dfe",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXJIdTBsTlNRUmQ5QVhsSExfdWZReDdSMmdCMm1EdVFnY01TS2VKY0ExLXBMczJ4SFJldUUyaV9WU0tjdk15LVhKRjJta0ZXdFJudFIwNGJSSmE1WnpwNVdQMmljNFBpcmtBcGN1SkdKVTFjRmtoMzdrbFZZcGlIendaaXJaMThyY0wwZU9EVHYyejg0R1hnRzhGdy1vWVN2b3kzUy1KdlQzLVFOZHoydlBDNjgxUGwyQjRR?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T06:18:39Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "대전고등법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "새소식 - 상세보기 대전고등법원",
+      "title": "새소식 - 상세보기",
+      "uid": "b05fc302ed0ce3fcfe126b52",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0tmY1l4NUl6Z1ZNZjhYczFBUW5JME1RMlRGVGVISGtucGxkU3JPLXE1bVJhRUVoRkI2dkVobUJ1dVEydkhTczNVaEFCeE5xV2dDOU96MUVBcXd4a3J1ZGFvemZtWVhFek9BaHo0YkxWVWFLVk05NVN5TWJuZHROMmN0N2NrcndlQ0xxa0J3?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T05:30:49Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "보험정책 금융위원회",
+      "title": "보험정책",
+      "uid": "0c614399a3830a99f7623929",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUzhkVlNhNFdIVmpWQWJlQ1N6eDd5WjJQaU9ZbDJ4dXhSbHZRVzRqeWVPR3E5aTdhQzJHQURWX2cyWjVYZlhxYmItZ2tudXJTallZT0F2c1B3Z2lLXy14OU51RjZ5TjlxRXFnNkdDaFByYXJ5OHllS2c0bm9BN0RiUHNGejB4Y3dyOG9iSmtSRGo4ckRJUGE3alBSQVd0Z0FRcEM0?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T02:05:13Z",
+      "query_names": [
+        "KR-NTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국세청",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "주요서식 국세청",
+      "title": "주요서식",
+      "uid": "3fd4abdfa8ecc8e57c9bbf6c",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NNElOV2drcjVtRlNzb1RPdmtkcFdkWndhNEdJRXM3QXF5d185dnBkMGdLNktTRTE0Wm1aLVpXdjB2d21fUGVaQjA4b29BWk5xZzFlSDJuSlFrR0NyRzV4THZvNU5OeTNoNHB1VTBKelVvOU81QWx1MTRSZw?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T02:00:24Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "주요 소식 금융위원회",
+      "title": "주요 소식",
+      "uid": "a9ced09d4b34e6e0182e1c58",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX016MTVNdU54eDJHZ0Z3X2JVOFlNc3BBeDNjMzY3dkZyVDN2U043T0R2Tm5UVkI3SGVibDZNRmpfZ1BBUmw4T0UzbUlJTjd1UWswUVFEeGNFX1pBTDJueVBQeVFQMHUwLU5WQmtCeEpRUUVCNXRZdktOX1BkTHFVdl9B?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T00:18:58Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "대한민국 법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "전국법원소식 >목록 대한민국 법원",
+      "title": "전국법원소식 >목록",
+      "uid": "785ecf19d281e1299cc4089b",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TVHBKUFEwSzRsY0Y0cXpsLTNmc2c5a2xyMTlJNGZFYUtCMVExaURUNHpSbDZuSVI2cXhsSEZVV25QbTJuZGxUWmVORFBvNE5DajQtTDRkZUV2NEhCNnhFZWVSN1JOOXM1Q3cwS0dMRU5DQXdRUnZRUkJueGQ?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T23:52:46Z",
+      "query_names": [
+        "KR-COURTS"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "대한민국 법원",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "양형위원회 제150차 회의 안내 대한민국 법원",
+      "title": "양형위원회 제150차 회의 안내",
+      "uid": "0f48b366ec67035f41a54dee",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2tTRVdSUWVnY2ExTGllcjZheUtMT29VRjFDTjF5OXlJUDFWVW90c2k3RktNNlFvOUsySDlwSnN2Sl9XVU92RC00U3g1XzRwOTVzWjNfRVBVa1Jva0RWWjRQNjhuRFRMYU96WHZRZHJYNlZ2b3NYNGtaNFd3R1pIeVhPNHU?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T22:24:01Z",
+      "query_names": [
+        "KR-LAW-ASSEMBLY"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국가법령정보센터",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "지하주차장 회전구간에 옥내소화전이 설치가 되어 있어 파손이 잦아 이전설치를 하고자 합니다. 가능한지요? 국가법령정보센터",
+      "title": "지하주차장 회전구간에 옥내소화전이 설치가 되어 있어 파손이 잦아 이전설치를 하고자 합니다. 가능한지요?",
+      "uid": "6384a2095e0ca43333592508",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVRydThXVlZMbzZ3WnlZaE5MZXBSVTVRbWlqSUFCUmRFM2NjMFcyTnZYMEFyb2hraTQxQXY4MlBmZ2hjREw4U1pWb0QwNk5RdkV2SGRwMUk1ejBLNGtKcFVkQ1VBN3VqSFl0bXNiaGNhZDdncXl0ejF6U3VRMzdfVDdzUVdWVVA5d0tsTHkwX2c5UkRRX2ZF?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T21:48:18Z",
+      "query_names": [
+        "KR-LAW-ASSEMBLY"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "국가법령정보센터",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "조문정보 국가법령정보센터",
+      "title": "조문정보",
+      "uid": "a3e6a03bdbefde217793b680",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUUJjdmpDYkphOFI0aWo1dFJvUTdHTmhIZ2dNdDB1aV83cXJ1aWRqWkVyREtfVTBtU3BJUkt2M1V6Vy1nWmlxVzhBZDhMNzREUkFISHhUX2t2RnpzOENnWXZzMmJuTVJVeHlHMXN4bzR2Nmo2NWluSGw1Z3dPRVhvOFFUekF6MmdzRHBDNEplVERFRWIxVWg4M0VkM2VTdHc2RDhVY2x6bDRHUnQ3RmF0bFpkTm41ZTRoRUlKMVVMM0d1SmQ2NXVHLWpKWVViejlINElLcXZOOWlqT2FXQ1hiNk5tT0xJYVFrRjBxRDF3?oc=5"
+    },
+    {
+      "category": "금융·소비자",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "대한민국",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T20:13:29Z",
+      "query_names": [
+        "KR-FSC-FSS"
+      ],
+      "relevance": "전문가용 AI의 설명·광고·소비자보호·금융규제 리스크에 관련",
+      "score": 28,
+      "source": "금융위원회",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "자본시장정책 금융위원회",
+      "title": "자본시장정책",
+      "uid": "7f61b2a3aad4247b04438e4d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnhNNGZYS1cyd1g5Tk1BQ1NGVkk1Mi16dGdQX2xXTWgzQWk1c1BlMkEwNGdtQUx1bjFnaC1VYXNjeG9WLUtSU3JTNEZWSVJHc0tqV08weEJOVzFMX3ZIZG5ERmZwcWNfbTRub3hZUk1aVGNZYWYxTzFqRU9KWlJKSmZ1d0FzejZfNngzV2ZzeTY2czNCUlhjQi04cG1HdWhwOEI0?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "영국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T14:20:19Z",
+      "query_names": [
+        "UK-GOV"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "Somerset Council",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "Addressing increasing demand and improving statutory compliance for children and young people with Special Educational Needs and Somerset Council",
+      "title": "Addressing increasing demand and improving statutory compliance for children and young people with Special Educational Needs and",
+      "uid": "0e5ff3756db5a51d93b82792",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSDdfck5YeGV2ZjhYUVBxSm1GWHRodEE5ZGhkaTUxcExDaWJhb1hpUXdxMzdOY0tDOFhvOFhDUHdreV84eGRFelZaai04YTM5NXg5VHpxa21od056Z19icVg3NnhYaExWTldUNHAwcjZNekJtZklWUEl3d3RtMS1nU0JWSGRqUGFWckc1eXBHVDBqdmpDV2xyUnp0bGowV3A1TXI5MlM0Ylo3TlRaRWJOYmtDNGZ6cldxN2NQQ21VS1kyQVk5RUY5aVhQUGxkSGphTGNYZzlOYWJrcXFkdkJfbHRFbGtHZkZ5d0RVNy1GbDVWaTZoWkpzZmRNUXBBenlWcHZBaUt5RGJoNVE0c0E?oc=5"
+    },
+    {
+      "category": "AI 규제·거버넌스",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "영국",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T06:18:27Z",
+      "query_names": [
+        "UK-ICO-CMA"
+      ],
+      "relevance": "AI 제공자·배포자 의무와 거버넌스 설계에 영향을 줄 수 있음",
+      "score": 28,
+      "source": "ICO",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "Nustream Artificial Intelligence Ltd ICO",
+      "title": "Nustream Artificial Intelligence Ltd",
+      "uid": "5f8dfa5f96a449fd715a1114",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNM0lyeFdOZjlpSjNNaDZuWWpLMHlBdEhnVkJHckNuRFpkYlpYQUs0VU54eVV6VTJiNUJiYVJHT3JzRmdZeHdXZVNPcjRfUEl1UUtiU0s0ZEY?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "일본",
+      "kind": "regulatory_news",
+      "published_at": "2026-12-31T23:05:59Z",
+      "query_names": [
+        "JP-METI-DIGITAL"
+      ],
+      "relevance": "세무·법률 AI 사업과의 관련성은 원문 검토가 필요",
+      "score": 28,
+      "source": "デジタル庁",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "古川デジタル大臣 令和9年 年頭所感 デジタル庁",
+      "title": "古川デジタル大臣 令和9年 年頭所感",
+      "uid": "8e466012f346f9944d116d0d",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54MG5mVDQyUktCTG8tTEZ4bjFuTUZ5elRHQm1SalVyU0MzWTczSFBjZ2ROaG4xX0lId1FEeTFwNW13SjNIelRzNVZ1SWxtUklVaDloVEVtdUNYUHk1Z2QxVjRfZEVqYms4YlJFbVNvVUljWk15clBB?oc=5"
+    },
+    {
+      "category": "저작권·지식재산",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "국제",
+      "kind": "regulatory_news",
+      "published_at": "2027-01-01T14:39:47Z",
+      "query_names": [
+        "INT-WIPO"
+      ],
+      "relevance": "학습데이터, 생성물, 소프트웨어·브랜드 권리관계에 영향을 줄 수 있음",
+      "score": 28,
+      "source": "WIPO - World Intellectual Property Organization",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "Nice Classification WIPO - World Intellectual Property Organization",
+      "title": "Nice Classification",
+      "uid": "a4d50e9356e55297926e160e",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU24tV3JHZ3p4VE81aGFSZVhneDFYcDhQbVR0eWl5ZWNQbWFveXNjOFZPaG1QQ0Q0RXNVTEhRMUFfOXRyc0lpWlphYjZROWFlRE9UakxBb3hfSWU2a2xBQ0J4T1RYSWF0R1FSQUpLY29UVmJOMWJHY3BsOGpDakJsZnRldG1hRkpqYmRRX2llN004VGItTGJLTjU3R2diLWQtZ3o1X0dwbTdlaERabUJxVg?oc=5"
+    },
+    {
+      "category": "기타",
+      "evidence": "Google News RSS 색인. 링크의 원문·발표기관·시행일을 확인해야 함.",
+      "importance": "낮음",
+      "jurisdiction": "시장",
+      "kind": "market_news",
+      "published_at": "2027-01-01T05:23:06Z",
+      "query_names": [
+        "Market-News-4"
+      ],
+      "relevance": "세무·회계·리걸테크 경쟁환경과 제품 포지셔닝에 관련",
+      "score": 5,
+      "source": "CEO Economy",
+      "status": "RSS 색인·원문 확인 필요",
+      "summary": "삼목에스폼(주) 이사회·등기임원 인물DB CEO Economy",
+      "title": "삼목에스폼(주) 이사회·등기임원 인물DB",
+      "uid": "36417ef1fa1b25437d559c15",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhdkVCczZISGM5ckFsVFE5N1VIYm1KTXFWMXJoTkdHVnpCcWEwal9KUXlqQ0s0ZW9QOHlRRk10SlFFR21oNG5tQ1RLZFlPeVZudDFr?oc=5"
+    }
+  ],
+  "schema_version": 1
+}
